@@ -1,0 +1,1369 @@
+:root {
+  --tjq-navy: #0B1530;
+  --tjq-twilight: #162544;
+  --tjq-cream: #F6F1E8;
+  --tjq-gold: #D8B06A;
+  --tjq-gold-deep: #855C1C;
+  --tjq-antique: #B98A42;
+  --tjq-ivory: #FAF7F0;
+  --tjq-charcoal: #2A2430;
+  --tjq-ink: #1A1822;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--tjq-cream);
+  color: var(--tjq-charcoal);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Remove default white inner content boxes inside sections & footer */
+section[id^="section-"] > div,
+section[id^="section-"] div[id^="row-"],
+#websitefooter-4212c176 > div {
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+/* Hide leftover empty placeholder rows cleanly */
+#row-184445dd,
+#row-29fd8315,
+#row-cd61560d,
+#row-3152b7a5,
+#row-1c02f408,
+#row-c5c025fb,
+#row-8133d546,
+#row-41fe3eec,
+#row-05b55300,
+#row-b75439d1,
+#row-fadf6ad3,
+#row-ecfa79d6,
+#row-7d42f483,
+#row-fd7b7740,
+#row-28a52154 {
+  display: none !important;
+}
+
+/* =========================================================================
+   SHARED WEBSITE HEADER
+   ========================================================================= */
+#websiteheader-92fd9ead {
+  background-color: var(--tjq-navy) !important;
+  border-bottom: 1px solid rgba(216, 176, 106, 0.22) !important;
+  position: sticky !important;
+  top: 0 !important;
+  z-index: 60 !important;
+}
+#websiteheader-92fd9ead span[type="WebsiteLogo"] {
+  font-family: 'Cormorant Garamond', Georgia, serif !important;
+  color: #E8C988 !important;
+  letter-spacing: 0.14em !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 12px !important;
+}
+#websiteheader-92fd9ead span[type="WebsiteLogo"]::before {
+  content: "";
+  display: inline-block;
+  width: 36px;
+  height: 36px;
+  flex-shrink: 0;
+  background: url("https://diane6412.github.io/thejourneyquest-assets/img/logo-compass-gold.png") center/contain no-repeat;
+}
+#menu-53f79670 a {
+  font-family: 'Lora', Georgia, serif !important;
+  font-size: 15.5px !important;
+  color: #E8E3DA !important;
+  text-decoration: none !important;
+  padding-bottom: 4px !important;
+  border-bottom: 1.5px solid transparent !important;
+  transition: color 0.2s ease, border-color 0.2s ease !important;
+}
+#menu-53f79670 a:hover {
+  color: var(--tjq-gold) !important;
+}
+#menu-53f79670 a.tjq-nav-active {
+  color: var(--tjq-gold) !important;
+  border-bottom-color: var(--tjq-gold) !important;
+}
+#websiteheader-92fd9ead button svg,
+#websiteheader-92fd9ead [role="button"] svg {
+  color: #FAF7F0 !important;
+  stroke: #FAF7F0 !important;
+  fill: #FAF7F0 !important;
+}
+
+/* =========================================================================
+   HOME 1: HERO SECTION — Vivid twilight horizon, left-aligned, NO CTA
+   ========================================================================= */
+#section-bfb05ca6 {
+  background-color: var(--tjq-navy) !important;
+  background-image:
+    linear-gradient(90deg, rgba(11,21,48,0.48) 0%, rgba(11,21,48,0.22) 36%, rgba(11,21,48,0.0) 58%),
+    url("https://diane6412.github.io/thejourneyquest-assets/img/hero-desktop.jpg") !important;
+  background-size: cover !important;
+  background-position: 78% 50% !important;
+  background-repeat: no-repeat !important;
+  min-height: 610px !important;
+  display: flex !important;
+  align-items: center !important;
+  padding-top: 72px !important;
+  padding-bottom: 72px !important;
+}
+#section-bfb05ca6 > div {
+  width: 100% !important;
+  max-width: 1140px !important;
+  margin: 0 auto !important;
+  padding-left: 24px !important;
+  padding-right: 24px !important;
+}
+#row-849347ca, #row-8f4d96ee {
+  max-width: 560px !important;
+  margin-left: 0 !important;
+  margin-right: auto !important;
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+}
+#text-dd8d42ac, #text-dd8d42ac p, #text-dd8d42ac span {
+  font-family: 'Cormorant Garamond', Georgia, serif !important;
+  font-size: clamp(3rem, 5.2vw, 4.5rem) !important;
+  line-height: 1.04 !important;
+  font-weight: 500 !important;
+  color: #FAF7F0 !important;
+  text-align: left !important;
+  text-shadow: 0 2px 18px rgba(11,21,48,0.55) !important;
+}
+#text-dd8d42ac::after {
+  content: "";
+  display: block;
+  width: 68px;
+  height: 1.5px;
+  background: rgba(216, 176, 106, 0.92);
+  margin: 24px 0 18px 0;
+}
+#text-48fb9f3b, #text-48fb9f3b p, #text-48fb9f3b span {
+  font-family: 'Lora', Georgia, serif !important;
+  font-size: 18.5px !important;
+  line-height: 1.62 !important;
+  color: #EDE7DB !important;
+  text-align: left !important;
+  max-width: 450px !important;
+  text-shadow: 0 1px 14px rgba(11,21,48,0.58) !important;
+}
+#text-ad6bfeb5 {
+  margin-top: 22px !important;
+}
+#text-ad6bfeb5, #text-ad6bfeb5 p, #text-ad6bfeb5 span {
+  font-family: 'Lora', Georgia, serif !important;
+  font-size: 14px !important;
+  line-height: 1.5 !important;
+  letter-spacing: 0.22em !important;
+  text-transform: uppercase !important;
+  font-weight: 500 !important;
+  color: #D8B06A !important;
+  text-align: left !important;
+  text-shadow: 0 1px 12px rgba(11,21,48,0.65) !important;
+}
+@media (max-width: 767px) {
+  #section-bfb05ca6 {
+    background-image:
+      linear-gradient(180deg, rgba(11,21,48,0.56) 0%, rgba(11,21,48,0.26) 44%, rgba(11,21,48,0.0) 70%),
+      url("https://diane6412.github.io/thejourneyquest-assets/img/hero-mobile.jpg") !important;
+    background-position: center bottom !important;
+    min-height: 600px !important;
+    align-items: flex-start !important;
+    padding-top: 44px !important;
+    padding-bottom: 240px !important;
+  }
+}
+
+/* =========================================================================
+   HOME 2: ABOUT STRIP — Warm Cream, vertical gold divider, moon phase motif
+   ========================================================================= */
+#section-3b390cd5 {
+  background-color: var(--tjq-cream) !important;
+  border-bottom: 1px solid rgba(185, 138, 66, 0.22) !important;
+  padding-top: 46px !important;
+  padding-bottom: 46px !important;
+}
+#text-799b848b, #text-799b848b p, #text-799b848b span, #text-799b848b strong {
+  font-family: 'Lora', Georgia, serif !important;
+  font-size: 12.5px !important;
+  line-height: 1.5 !important;
+  letter-spacing: 0.16em !important;
+  text-transform: uppercase !important;
+  font-weight: 600 !important;
+  color: var(--tjq-gold-deep) !important;
+  text-align: left !important;
+}
+#text-e3a7c8b8, #text-e3a7c8b8 p, #text-e3a7c8b8 span {
+  font-family: 'Cormorant Garamond', Georgia, serif !important;
+  font-size: 36px !important;
+  line-height: 1.14 !important;
+  font-weight: 500 !important;
+  color: var(--tjq-ink) !important;
+  text-align: left !important;
+}
+#text-57435127, #text-57435127 p, #text-57435127 span {
+  font-family: 'Lora', Georgia, serif !important;
+  font-size: 16.5px !important;
+  line-height: 1.66 !important;
+  color: var(--tjq-charcoal) !important;
+  text-align: left !important;
+}
+@media (min-width: 992px) {
+  #row-8a12c3a8 > div:nth-child(2) {
+    border-left: 1px solid rgba(185, 138, 66, 0.58);
+    padding-left: 34px !important;
+  }
+}
+#image-30d8033b {
+  max-width: 215px !important;
+  height: auto !important;
+}
+
+/* =========================================================================
+   HOME 3: THREE PATHWAYS — Equal-height Navy cards, gold borders, bottom CTAs
+   ========================================================================= */
+#section-ca050d76 {
+  background-color: var(--tjq-navy) !important;
+  padding-top: 66px !important;
+  padding-bottom: 68px !important;
+}
+@media (min-width: 768px) {
+  #row-5eea6219 {
+    display: flex !important;
+    align-items: stretch !important;
+    gap: 28px !important;
+  }
+  #row-5eea6219 > div {
+    flex: 1 1 0% !important;
+    display: flex !important;
+    flex-direction: column !important;
+    margin: 0 !important;
+  }
+}
+#row-b87c8370, #row-ceb55f74, #row-54b766ee {
+  background: linear-gradient(180deg, #11203F 0%, #0C1833 100%) !important;
+  border: 1px solid rgba(216, 176, 106, 0.45) !important;
+  border-radius: 14px !important;
+  overflow: hidden !important;
+  padding: 0 0 26px 0 !important;
+  display: flex !important;
+  flex-direction: column !important;
+  flex: 1 1 auto !important;
+  height: 100% !important;
+  box-shadow: 0 12px 32px rgba(5, 10, 24, 0.35) !important;
+  transition: transform 0.25s ease, border-color 0.25s ease !important;
+}
+#row-b87c8370:hover, #row-ceb55f74:hover, #row-54b766ee:hover {
+  transform: translateY(-2px);
+  border-color: rgba(216, 176, 106, 0.72) !important;
+}
+#row-b87c8370 > div, #row-ceb55f74 > div, #row-54b766ee > div {
+  display: flex !important;
+  flex-direction: column !important;
+  flex: 1 1 auto !important;
+  height: 100% !important;
+}
+#image-aa46d647, #image-92cdc4a1, #image-b3726725 {
+  width: 100% !important;
+  aspect-ratio: 2 / 1 !important;
+  object-fit: cover !important;
+  border-radius: 0 !important;
+  border-bottom: 1px solid rgba(216, 176, 106, 0.35) !important;
+  display: block !important;
+}
+#text-064b4498, #text-b51cc0fb, #text-6f9968dd {
+  padding: 22px 24px 0 78px !important;
+  margin-top: 0 !important;
+  min-height: 70px !important;
+  text-align: left !important;
+  background-repeat: no-repeat !important;
+  background-position: 24px 24px !important;
+  background-size: 40px 40px !important;
+}
+#text-064b4498 { background-image: url("https://diane6412.github.io/thejourneyquest-assets/img/icon-book-gold.png") !important; }
+#text-b51cc0fb { background-image: url("https://diane6412.github.io/thejourneyquest-assets/img/icon-compass-gold.png") !important; }
+#text-6f9968dd { background-image: url("https://diane6412.github.io/thejourneyquest-assets/img/icon-circles-gold.png") !important; }
+
+#text-064b4498::before, #text-b51cc0fb::before, #text-6f9968dd::before {
+  display: block;
+  font-family: 'Lora', Georgia, serif;
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.2em;
+  color: #D8B06A;
+  margin-bottom: 4px;
+  font-style: normal;
+  text-align: left;
+}
+#text-064b4498::before { content: "READ"; }
+#text-b51cc0fb::before { content: "LEARN"; }
+#text-6f9968dd::before { content: "EXPLORE"; }
+
+#text-064b4498 p, #text-b51cc0fb p, #text-6f9968dd p {
+  font-family: 'Cormorant Garamond', Georgia, serif !important;
+  font-style: italic !important;
+  font-weight: 400 !important;
+  font-size: 25px !important;
+  line-height: 1.18 !important;
+  color: #FAF7F0 !important;
+  text-align: left !important;
+  margin: 0 !important;
+}
+#text-8930b336, #text-3b9cc2e8, #text-493ee010 {
+  padding: 16px 24px 24px 24px !important;
+  margin-top: 0 !important;
+  flex-grow: 1 !important;
+}
+#text-8930b336 p, #text-3b9cc2e8 p, #text-493ee010 p,
+#text-8930b336 span, #text-3b9cc2e8 span, #text-493ee010 span {
+  font-family: 'Lora', Georgia, serif !important;
+  font-size: 16px !important;
+  line-height: 1.62 !important;
+  color: #E4DEC9 !important;
+  text-align: left !important;
+}
+#row-b87c8370 > div > div:last-child,
+#row-ceb55f74 > div > div:last-child,
+#row-54b766ee > div > div:last-child {
+  margin-top: auto !important;
+}
+#button-e30aadb6, #button-22039e5c, #button-fb0dd588 {
+  width: calc(100% - 48px) !important;
+  margin: 0 24px !important;
+  border-radius: 999px !important;
+  padding: 13px 20px !important;
+  font-family: 'Lora', Georgia, serif !important;
+  font-size: 15.5px !important;
+  font-weight: 500 !important;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease !important;
+}
+#button-e30aadb6 {
+  background: linear-gradient(135deg, #ECCD8E 0%, #D8B06A 55%, #C5974E 100%) !important;
+  color: #0B1530 !important;
+  border: 1px solid #E5C482 !important;
+}
+#button-e30aadb6:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 20px rgba(216, 176, 106, 0.35);
+}
+#button-22039e5c, #button-fb0dd588 {
+  background: rgba(11, 21, 48, 0.55) !important;
+  color: #FAF7F0 !important;
+  border: 1.5px solid rgba(216, 176, 106, 0.82) !important;
+}
+#button-22039e5c:hover, #button-fb0dd588:hover {
+  background: rgba(216, 176, 106, 0.14) !important;
+  border-color: #E8C784 !important;
+  transform: translateY(-1px);
+}
+
+/* =========================================================================
+   HOME 4: FROM ON BEING AND BECOMING — Clean editorial essay grid
+   ========================================================================= */
+#section-fde900cb {
+  background-color: var(--tjq-cream) !important;
+  padding-top: 62px !important;
+  padding-bottom: 72px !important;
+}
+#row-93c3e8cf {
+  border-bottom: 1px solid rgba(185, 138, 66, 0.34) !important;
+  padding-bottom: 14px !important;
+  margin-bottom: 28px !important;
+}
+@media (min-width: 768px) {
+  #row-93c3e8cf > div {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: baseline !important;
+    justify-content: space-between !important;
+    width: 100% !important;
+  }
+  #text-4fd54e86, #text-4fd54e86 p { text-align: left !important; }
+  #text-c314ab18, #text-c314ab18 p { text-align: right !important; white-space: nowrap !important; }
+}
+#text-4fd54e86, #text-4fd54e86 p, #text-4fd54e86 span {
+  font-family: 'Cormorant Garamond', Georgia, serif !important;
+  font-size: clamp(2rem, 3.2vw, 2.6rem) !important;
+  line-height: 1.15 !important;
+  font-weight: 500 !important;
+  color: var(--tjq-ink) !important;
+  margin: 0 !important;
+}
+#text-c314ab18, #text-c314ab18 p, #text-c314ab18 span, #text-c314ab18 a {
+  font-family: 'Lora', Georgia, serif !important;
+  font-size: 15.5px !important;
+  font-weight: 500 !important;
+  color: var(--tjq-gold-deep) !important;
+  text-decoration: none !important;
+  margin: 0 !important;
+}
+#text-c314ab18 a:hover { text-decoration: underline !important; }
+
+#image-721aaf40, #image-34aeb8cb, #image-fcd61c8c {
+  width: 100% !important;
+  aspect-ratio: 2 / 1 !important;
+  object-fit: cover !important;
+  border-radius: 10px !important;
+  border: 1px solid rgba(185, 138, 66, 0.25) !important;
+  transition: transform 0.35s ease !important;
+}
+#image-721aaf40:hover, #image-34aeb8cb:hover, #image-fcd61c8c:hover {
+  transform: scale(1.015);
+}
+#text-c44a4f7d, #text-309f6f15, #text-3eec2ec6 {
+  margin-top: 14px !important;
+}
+#text-c44a4f7d p, #text-309f6f15 p, #text-3eec2ec6 p,
+#text-c44a4f7d a, #text-309f6f15 a, #text-3eec2ec6 a {
+  font-family: 'Cormorant Garamond', Georgia, serif !important;
+  font-size: 25px !important;
+  line-height: 1.2 !important;
+  font-weight: 600 !important;
+  color: var(--tjq-ink) !important;
+  text-decoration: none !important;
+  text-align: left !important;
+  transition: color 0.2s ease !important;
+}
+#text-c44a4f7d a:hover, #text-309f6f15 a:hover, #text-3eec2ec6 a:hover {
+  color: var(--tjq-gold-deep) !important;
+}
+#text-bf5cdfce p, #text-5413cb50 p, #text-5580364c p {
+  font-family: 'Lora', Georgia, serif !important;
+  font-size: 15.5px !important;
+  line-height: 1.58 !important;
+  color: #3A3342 !important;
+  text-align: left !important;
+}
+.tjq-meta {
+  display: block;
+  margin-top: 12px;
+  font-family: 'Lora', Georgia, serif;
+  font-size: 12px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #786E65;
+}
+
+/* =========================================================================
+   SHARED WEBSITE FOOTER — Full-bleed vivid twilight horizon
+   ========================================================================= */
+footer:has(#websitefooter-4212c176) {
+  background-color: var(--tjq-navy) !important;
+  background-image:
+    linear-gradient(180deg, rgba(11,21,48,0.52) 0%, rgba(11,21,48,0.20) 54%, rgba(11,21,48,0.48) 100%),
+    url("https://diane6412.github.io/thejourneyquest-assets/img/footer-horizon.jpg") !important;
+  background-size: cover !important;
+  background-position: center bottom !important;
+  background-repeat: no-repeat !important;
+  border-top: 1px solid rgba(216, 176, 106, 0.28) !important;
+  width: 100% !important;
+}
+#websitefooter-4212c176 {
+  background: transparent !important;
+  border: none !important;
+  padding-top: 64px !important;
+  padding-bottom: 42px !important;
+}
+#text-90c301a0::before {
+  content: "";
+  display: block;
+  width: 44px;
+  height: 44px;
+  margin: 0 auto 14px auto;
+  background: url("https://diane6412.github.io/thejourneyquest-assets/img/icon-envelope-gold.png") center/contain no-repeat;
+}
+#text-90c301a0, #text-90c301a0 p, #text-90c301a0 span {
+  font-family: 'Cormorant Garamond', Georgia, serif !important;
+  font-size: clamp(2rem, 3.4vw, 2.75rem) !important;
+  line-height: 1.14 !important;
+  font-weight: 500 !important;
+  color: #FAF7F0 !important;
+  text-align: center !important;
+  text-shadow: 0 2px 16px rgba(11,21,48,0.6) !important;
+}
+#text-e2f48826, #text-e2f48826 p, #text-e2f48826 span {
+  font-family: 'Lora', Georgia, serif !important;
+  font-size: 17px !important;
+  line-height: 1.6 !important;
+  color: #EDE7DB !important;
+  text-align: center !important;
+  text-shadow: 0 1px 12px rgba(11,21,48,0.6) !important;
+}
+#text-2ce102d6 {
+  text-align: center !important;
+  margin-top: 18px !important;
+}
+#text-2ce102d6 p {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  text-align: center !important;
+}
+#text-2ce102d6 a {
+  display: inline-block !important;
+  padding: 13px 34px !important;
+  border-radius: 999px !important;
+  background: linear-gradient(135deg, #ECCD8E 0%, #D8B06A 55%, #C5974E 100%) !important;
+  color: #0B1530 !important;
+  font-family: 'Lora', Georgia, serif !important;
+  font-size: 15.5px !important;
+  font-weight: 500 !important;
+  text-decoration: none !important;
+  border: 1px solid #E5C482 !important;
+  box-shadow: 0 6px 22px rgba(11, 21, 48, 0.38) !important;
+  transition: transform 0.2s ease, box-shadow 0.2s ease !important;
+}
+#text-2ce102d6 a:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 8px 26px rgba(216, 176, 106, 0.42) !important;
+}
+#text-39b94157, #text-39b94157 p, #text-39b94157 a {
+  font-family: 'Lora', Georgia, serif !important;
+  font-size: 13.5px !important;
+  color: #EDE7DB !important;
+  text-decoration: none !important;
+  text-align: center !important;
+  text-shadow: 0 1px 10px rgba(11,21,48,0.75) !important;
+}
+#text-39b94157 a:hover {
+  color: #D8B06A !important;
+  text-decoration: underline !important;
+}
+#text-06ca5316, #text-06ca5316 p {
+  font-family: 'Lora', Georgia, serif !important;
+  font-size: 13px !important;
+  color: rgba(246, 241, 232, 0.84) !important;
+  text-align: center !important;
+  text-shadow: 0 1px 10px rgba(11,21,48,0.8) !important;
+}
+
+/* =========================================================================
+   SUPPORTING PAGES: SHARED DARK NAVY PAGE HEROES
+   Learn (#section-12215af9), Readings (#section-e9194729),
+   About (#section-40d99003), Contact (#section-9c6f2048),
+   Privacy (#section-126ac7d4), Terms (#section-51f35ab8)
+   ========================================================================= */
+#section-12215af9,
+#section-e9194729,
+#section-40d99003,
+#section-9c6f2048,
+#section-126ac7d4,
+#section-51f35ab8 {
+  background:
+    radial-gradient(ellipse 75% 90% at 86% 18%, rgba(216, 176, 106, 0.14) 0%, rgba(11, 21, 48, 0) 60%),
+    linear-gradient(180deg, #0B1530 0%, #132245 100%) !important;
+  border-bottom: 1px solid rgba(216, 176, 106, 0.30) !important;
+  padding-top: 64px !important;
+  padding-bottom: 64px !important;
+}
+#section-12215af9 > div,
+#section-e9194729 > div,
+#section-40d99003 > div,
+#section-9c6f2048 > div,
+#section-126ac7d4 > div,
+#section-51f35ab8 > div {
+  max-width: 1060px !important;
+  margin: 0 auto !important;
+  padding-left: 24px !important;
+  padding-right: 24px !important;
+}
+
+/* Page Hero H1s */
+#headline-1339332b, #headline-1339332b p, #headline-1339332b h1,
+#headline-4646be24, #headline-4646be24 p, #headline-4646be24 h1,
+#headline-9699f993, #headline-9699f993 p, #headline-9699f993 h1,
+#headline-fe5e0c12, #headline-fe5e0c12 p, #headline-fe5e0c12 h1,
+#headline-dc4a29b0, #headline-dc4a29b0 p, #headline-dc4a29b0 h1,
+#headline-a8499684, #headline-a8499684 p, #headline-a8499684 h1 {
+  font-family: 'Cormorant Garamond', Georgia, serif !important;
+  font-size: clamp(2.5rem, 4.4vw, 3.6rem) !important;
+  line-height: 1.1 !important;
+  font-weight: 500 !important;
+  color: #FAF7F0 !important;
+  text-align: left !important;
+  max-width: 780px !important;
+}
+
+/* Gold eyebrows above each page H1 */
+#headline-1339332b::before,
+#headline-4646be24::before,
+#headline-9699f993::before,
+#headline-fe5e0c12::before,
+#headline-dc4a29b0::before,
+#headline-a8499684::before {
+  display: block;
+  font-family: 'Lora', Georgia, serif;
+  font-size: 12.5px;
+  font-weight: 500;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--tjq-gold);
+  margin-bottom: 14px;
+}
+#headline-1339332b::before { content: "LEARN & EXPLORE"; }
+#headline-4646be24::before { content: "ONE-TO-ONE REFLECTION"; }
+#headline-9699f993::before { content: "ABOUT THE JOURNEY QUEST"; }
+#headline-fe5e0c12::before { content: "ENQUIRIES & CONNECTION"; }
+#headline-dc4a29b0::before { content: "LEGAL & PRIVACY"; }
+#headline-a8499684::before { content: "LEGAL & TERMS"; }
+
+/* Gold hairline accent beneath each page H1 */
+#headline-1339332b::after,
+#headline-4646be24::after,
+#headline-9699f993::after,
+#headline-fe5e0c12::after,
+#headline-dc4a29b0::after,
+#headline-a8499684::after {
+  content: "";
+  display: block;
+  width: 64px;
+  height: 1.5px;
+  background: rgba(216, 176, 106, 0.88);
+  margin: 20px 0 8px 0;
+}
+
+/* Page Hero Intro Paragraphs */
+#text-06f4a06f, #text-06f4a06f p,
+#text-1e1bdf03, #text-1e1bdf03 p,
+#text-42e0e1ab, #text-42e0e1ab p,
+#text-b97a5f93, #text-b97a5f93 p,
+#text-1f9e4052, #text-1f9e4052 p,
+#text-474ee252, #text-474ee252 p {
+  font-family: 'Lora', Georgia, serif !important;
+  font-size: 18px !important;
+  line-height: 1.66 !important;
+  color: #E8E2D5 !important;
+  text-align: left !important;
+  max-width: 720px !important;
+}
+
+/* =========================================================================
+   SUPPORTING PAGES: SHARED BUTTON & KICKER STYLES
+   ========================================================================= */
+.tjq-kicker {
+  display: block;
+  font-family: 'Lora', Georgia, serif;
+  font-size: 11.5px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--tjq-gold-deep);
+  margin-bottom: 8px;
+}
+#section-2b3e5999 .tjq-kicker,
+#section-cbc24b16 .tjq-kicker,
+#section-bc0f14ce .tjq-kicker {
+  color: var(--tjq-gold);
+}
+
+/* Primary Gold Pill Buttons on Supporting Pages */
+#button-33095979,
+#button-f02c5946,
+#button-77fb1a87,
+#submit-button-1e620261 {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  background: linear-gradient(135deg, #ECCD8E 0%, #D8B06A 55%, #C5974E 100%) !important;
+  color: #0B1530 !important;
+  border: 1px solid #E5C482 !important;
+  border-radius: 999px !important;
+  padding: 13px 30px !important;
+  font-family: 'Lora', Georgia, serif !important;
+  font-size: 15.5px !important;
+  font-weight: 500 !important;
+  text-decoration: none !important;
+  box-shadow: 0 6px 20px rgba(11, 21, 48, 0.25) !important;
+  transition: transform 0.2s ease, box-shadow 0.2s ease !important;
+  cursor: pointer !important;
+}
+#button-33095979:hover,
+#button-f02c5946:hover,
+#button-77fb1a87:hover,
+#submit-button-1e620261:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 8px 24px rgba(216, 176, 106, 0.38) !important;
+}
+
+/* Secondary Outlined Gold Pill Buttons on Dark Navy Sections */
+#button-b4281e5a,
+#button-37ca817c,
+#button-3bb4c6fb,
+#button-7d3f29b0,
+#button-d9192847 {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  background: rgba(11, 21, 48, 0.55) !important;
+  color: #FAF7F0 !important;
+  border: 1.5px solid rgba(216, 176, 106, 0.80) !important;
+  border-radius: 999px !important;
+  padding: 12px 28px !important;
+  font-family: 'Lora', Georgia, serif !important;
+  font-size: 15px !important;
+  font-weight: 500 !important;
+  text-decoration: none !important;
+  transition: transform 0.2s ease, background 0.2s ease, border-color 0.2s ease !important;
+}
+#button-b4281e5a:hover,
+#button-37ca817c:hover,
+#button-3bb4c6fb:hover,
+#button-7d3f29b0:hover,
+#button-d9192847:hover {
+  background: rgba(216, 176, 106, 0.16) !important;
+  border-color: #E8C784 !important;
+  transform: translateY(-1px);
+}
+
+/* =========================================================================
+   LEARN & EXPLORE (/learn)
+   ========================================================================= */
+#section-a211b139 {
+  background-color: var(--tjq-cream) !important;
+  padding-top: 64px !important;
+  padding-bottom: 72px !important;
+}
+#section-a211b139 > div {
+  max-width: 1120px !important;
+  margin: 0 auto !important;
+  padding-left: 24px !important;
+  padding-right: 24px !important;
+}
+#text-a5955304::before {
+  content: "SYMBOLIC UTILITIES";
+  display: block;
+  font-family: 'Lora', Georgia, serif;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  color: var(--tjq-gold-deep);
+  margin-bottom: 8px;
+}
+#text-a5955304, #text-a5955304 p {
+  font-family: 'Cormorant Garamond', Georgia, serif !important;
+  font-size: 38px !important;
+  line-height: 1.15 !important;
+  font-weight: 500 !important;
+  color: var(--tjq-ink) !important;
+  text-align: left !important;
+}
+#text-43b5379f, #text-43b5379f p {
+  font-family: 'Lora', Georgia, serif !important;
+  font-size: 16.5px !important;
+  line-height: 1.65 !important;
+  color: #3E3647 !important;
+  max-width: 700px !important;
+  margin-bottom: 24px !important;
+}
+@media (min-width: 768px) {
+  #row-c1ac4465 {
+    display: flex !important;
+    align-items: stretch !important;
+    gap: 24px !important;
+  }
+  #row-c1ac4465 > div {
+    flex: 1 1 0% !important;
+    display: flex !important;
+    flex-direction: column !important;
+    margin: 0 !important;
+  }
+}
+#row-c1ac4465 > div {
+  background: var(--tjq-ivory) !important;
+  border: 1px solid rgba(185, 138, 66, 0.34) !important;
+  border-radius: 14px !important;
+  overflow: hidden !important;
+  padding: 0 0 24px 0 !important;
+  box-shadow: 0 8px 26px rgba(26, 24, 34, 0.06) !important;
+  transition: transform 0.25s ease, border-color 0.25s ease !important;
+  margin-bottom: 20px !important;
+}
+#row-c1ac4465 > div:hover {
+  transform: translateY(-2px);
+  border-color: rgba(185, 138, 66, 0.65) !important;
+}
+#image-8d4fb7f4, #image-6e3a810e, #image-a5b1f5d5 {
+  width: 100% !important;
+  aspect-ratio: 16 / 10 !important;
+  object-fit: cover !important;
+  border-bottom: 1px solid rgba(185, 138, 66, 0.28) !important;
+  display: block !important;
+}
+#text-3b4143f4, #text-499c87f2, #text-cd7a64c4 {
+  padding: 20px 22px 6px 22px !important;
+}
+#text-3b4143f4 p, #text-499c87f2 p, #text-cd7a64c4 p {
+  font-family: 'Cormorant Garamond', Georgia, serif !important;
+  font-size: 26px !important;
+  line-height: 1.2 !important;
+  font-weight: 600 !important;
+  color: var(--tjq-ink) !important;
+  text-align: left !important;
+  margin: 0 !important;
+}
+#text-8d5a53bb, #text-bdc58fef, #text-3bf9e4b3 {
+  padding: 6px 22px 0 22px !important;
+}
+#text-8d5a53bb p, #text-bdc58fef p, #text-3bf9e4b3 p {
+  font-family: 'Lora', Georgia, serif !important;
+  font-size: 15.5px !important;
+  line-height: 1.62 !important;
+  color: #3A3342 !important;
+  text-align: left !important;
+}
+
+/* Learn Section 3: Courses & Guides (Deep Navy Band) */
+#section-2b3e5999 {
+  background: linear-gradient(180deg, #0B1530 0%, #111F40 100%) !important;
+  border-top: 1px solid rgba(216, 176, 106, 0.24) !important;
+  border-bottom: 1px solid rgba(216, 176, 106, 0.24) !important;
+  padding-top: 68px !important;
+  padding-bottom: 72px !important;
+}
+#section-2b3e5999 > div {
+  max-width: 920px !important;
+  margin: 0 auto !important;
+  padding-left: 24px !important;
+  padding-right: 24px !important;
+}
+#headline-d41a0514::before {
+  content: "GUIDED STUDY";
+  display: block;
+  font-family: 'Lora', Georgia, serif;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.2em;
+  color: var(--tjq-gold);
+  margin-bottom: 8px;
+}
+#headline-d41a0514, #headline-d41a0514 p, #headline-d41a0514 h2,
+#headline-0672f470, #headline-0672f470 p, #headline-0672f470 h2,
+#headline-e401f92c, #headline-e401f92c p, #headline-e401f92c h2 {
+  font-family: 'Cormorant Garamond', Georgia, serif !important;
+  color: #FAF7F0 !important;
+  text-align: left !important;
+}
+#headline-d41a0514, #headline-d41a0514 p { font-size: 40px !important; line-height: 1.14 !important; }
+#headline-0672f470, #headline-0672f470 p { font-size: 32px !important; line-height: 1.2 !important; margin-top: 18px !important; }
+#headline-e401f92c, #headline-e401f92c p { font-size: 30px !important; line-height: 1.22 !important; }
+#row-16cab666 {
+  border-top: 1px solid rgba(216, 176, 106, 0.28) !important;
+  margin-top: 42px !important;
+  padding-top: 38px !important;
+}
+#image-94112768 {
+  width: 100% !important;
+  max-width: 820px !important;
+  aspect-ratio: 21 / 9 !important;
+  object-fit: cover !important;
+  border-radius: 12px !important;
+  border: 1px solid rgba(216, 176, 106, 0.38) !important;
+  margin-top: 14px !important;
+}
+#text-354cf216, #text-354cf216 p,
+#text-7e6f23f3, #text-7e6f23f3 p {
+  font-family: 'Lora', Georgia, serif !important;
+  font-size: 16.5px !important;
+  line-height: 1.68 !important;
+  color: #E4DEC9 !important;
+  max-width: 760px !important;
+}
+#row-7b53c84b, #row-f3cb28f0 {
+  margin-top: 18px !important;
+}
+
+/* Learn Section 4: Reflective Disclaimer Band */
+#section-ecc23762 {
+  background-color: var(--tjq-cream) !important;
+  padding-top: 56px !important;
+  padding-bottom: 64px !important;
+}
+#section-ecc23762 > div {
+  max-width: 880px !important;
+  margin: 0 auto !important;
+  background: var(--tjq-ivory) !important;
+  border: 1px solid rgba(185, 138, 66, 0.30) !important;
+  border-left: 3.5px solid var(--tjq-antique) !important;
+  border-radius: 12px !important;
+  padding: 32px 36px !important;
+  box-shadow: 0 6px 20px rgba(26, 24, 34, 0.04) !important;
+}
+#headline-b4522fdd, #headline-b4522fdd p {
+  font-family: 'Cormorant Garamond', Georgia, serif !important;
+  font-size: 30px !important;
+  line-height: 1.2 !important;
+  color: var(--tjq-ink) !important;
+}
+#text-f6d2a7e1, #text-f6d2a7e1 p {
+  font-family: 'Lora', Georgia, serif !important;
+  font-size: 16px !important;
+  line-height: 1.68 !important;
+  color: #3A3342 !important;
+}
+
+/* =========================================================================
+   PERSONAL READINGS (/readings)
+   ========================================================================= */
+#image-06246069 {
+  width: 100% !important;
+  max-width: 960px !important;
+  aspect-ratio: 21 / 9 !important;
+  object-fit: cover !important;
+  border-radius: 14px !important;
+  border: 1px solid rgba(216, 176, 106, 0.42) !important;
+  margin-top: 24px !important;
+  box-shadow: 0 14px 36px rgba(5, 10, 24, 0.35) !important;
+}
+
+#section-b6204f55 {
+  background-color: var(--tjq-cream) !important;
+  padding-top: 64px !important;
+  padding-bottom: 64px !important;
+}
+#section-b6204f55 > div {
+  max-width: 880px !important;
+  margin: 0 auto !important;
+  padding-left: 24px !important;
+  padding-right: 24px !important;
+}
+#headline-e3b0561f, #headline-e3b0561f p {
+  font-family: 'Cormorant Garamond', Georgia, serif !important;
+  font-size: 38px !important;
+  line-height: 1.16 !important;
+  color: var(--tjq-ink) !important;
+}
+#text-1a9c6620, #text-1a9c6620 p {
+  font-family: 'Lora', Georgia, serif !important;
+  font-size: 17px !important;
+  line-height: 1.72 !important;
+  color: var(--tjq-charcoal) !important;
+  margin-bottom: 24px !important;
+}
+#row-9e4a9b0d {
+  background: var(--tjq-ivory) !important;
+  border: 1px solid rgba(185, 138, 66, 0.32) !important;
+  border-bottom: none !important;
+  border-left: 3.5px solid var(--tjq-antique) !important;
+  border-radius: 12px 12px 0 0 !important;
+  padding: 26px 32px 6px 32px !important;
+  margin-top: 28px !important;
+}
+#row-3ea13bc8 {
+  background: var(--tjq-ivory) !important;
+  border: 1px solid rgba(185, 138, 66, 0.32) !important;
+  border-top: none !important;
+  border-left: 3.5px solid var(--tjq-antique) !important;
+  border-radius: 0 0 12px 12px !important;
+  padding: 4px 32px 26px 32px !important;
+}
+#headline-84e1378f, #headline-84e1378f p {
+  font-family: 'Cormorant Garamond', Georgia, serif !important;
+  font-size: 27px !important;
+  line-height: 1.2 !important;
+  color: var(--tjq-gold-deep) !important;
+}
+#text-ee334a4b, #text-ee334a4b p {
+  font-family: 'Lora', Georgia, serif !important;
+  font-size: 16px !important;
+  line-height: 1.68 !important;
+  color: #3A3342 !important;
+}
+
+/* Readings Section 3: Signature Offering Card (Deep Navy) */
+#section-cbc24b16 {
+  background-color: var(--tjq-navy) !important;
+  padding-top: 68px !important;
+  padding-bottom: 72px !important;
+}
+#section-cbc24b16 > div {
+  max-width: 840px !important;
+  margin: 0 auto !important;
+  background: linear-gradient(180deg, #11203F 0%, #0C1833 100%) !important;
+  border: 1px solid rgba(216, 176, 106, 0.48) !important;
+  border-radius: 16px !important;
+  padding: 44px 44px !important;
+  box-shadow: 0 14px 36px rgba(5, 10, 24, 0.38) !important;
+}
+#headline-f1ea22aa::before {
+  content: "SIGNATURE OFFERING";
+  display: block;
+  font-family: 'Lora', Georgia, serif;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.2em;
+  color: var(--tjq-gold);
+  margin-bottom: 10px;
+}
+#headline-f1ea22aa, #headline-f1ea22aa p {
+  font-family: 'Cormorant Garamond', Georgia, serif !important;
+  font-size: 40px !important;
+  line-height: 1.14 !important;
+  color: #FAF7F0 !important;
+}
+#text-24158d96, #text-24158d96 p {
+  font-family: 'Lora', Georgia, serif !important;
+  font-size: 16.5px !important;
+  line-height: 1.72 !important;
+  color: #E4DEC9 !important;
+  margin-top: 12px !important;
+  margin-bottom: 24px !important;
+}
+
+/* Readings Section 4: How It Works, Practical Details, Common Questions */
+#section-f80acbfd {
+  background-color: var(--tjq-cream) !important;
+  padding-top: 64px !important;
+  padding-bottom: 72px !important;
+}
+#section-f80acbfd > div {
+  max-width: 860px !important;
+  margin: 0 auto !important;
+  padding-left: 24px !important;
+  padding-right: 24px !important;
+}
+#headline-483d5c0e, #headline-483d5c0e p,
+#headline-7031c95f, #headline-7031c95f p,
+#headline-64e0feff, #headline-64e0feff p {
+  font-family: 'Cormorant Garamond', Georgia, serif !important;
+  font-size: 32px !important;
+  line-height: 1.2 !important;
+  color: var(--tjq-ink) !important;
+}
+#row-2d9bd774, #row-5455aaf4 {
+  border-top: 1px solid rgba(185, 138, 66, 0.30) !important;
+  margin-top: 34px !important;
+  padding-top: 30px !important;
+}
+#text-ab84cc54 p, #text-301814c8 p, #text-83437cd0 p {
+  font-family: 'Lora', Georgia, serif !important;
+  font-size: 16.5px !important;
+  line-height: 1.74 !important;
+  color: var(--tjq-charcoal) !important;
+}
+
+/* =========================================================================
+   ABOUT (/about)
+   ========================================================================= */
+#section-a9d30889 {
+  background-color: var(--tjq-cream) !important;
+  padding-top: 60px !important;
+  padding-bottom: 66px !important;
+}
+#section-a9d30889 > div {
+  max-width: 880px !important;
+  margin: 0 auto !important;
+  padding-left: 24px !important;
+  padding-right: 24px !important;
+}
+#image-498d9a72 {
+  max-width: 240px !important;
+  height: auto !important;
+  margin-bottom: 12px !important;
+}
+#headline-d94e3dd7, #headline-d94e3dd7 p {
+  font-family: 'Cormorant Garamond', Georgia, serif !important;
+  font-size: 38px !important;
+  line-height: 1.15 !important;
+  color: var(--tjq-ink) !important;
+}
+#text-25ea0161, #text-25ea0161 p {
+  font-family: 'Lora', Georgia, serif !important;
+  font-size: 17px !important;
+  line-height: 1.74 !important;
+  color: var(--tjq-charcoal) !important;
+}
+
+/* About Section 3: Founder Diane Gatto (Deep Navy) */
+#section-bc0f14ce {
+  background: linear-gradient(180deg, #0B1530 0%, #111F40 100%) !important;
+  border-top: 1px solid rgba(216, 176, 106, 0.24) !important;
+  border-bottom: 1px solid rgba(216, 176, 106, 0.24) !important;
+  padding-top: 68px !important;
+  padding-bottom: 72px !important;
+}
+#section-bc0f14ce > div {
+  max-width: 880px !important;
+  margin: 0 auto !important;
+  padding-left: 24px !important;
+  padding-right: 24px !important;
+}
+#image-82a50644 {
+  max-width: 84px !important;
+  height: auto !important;
+  margin-bottom: 10px !important;
+}
+#headline-b1859cdf::before {
+  content: "FOUNDER · DIANE GATTO";
+  display: block;
+  font-family: 'Lora', Georgia, serif;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.2em;
+  color: var(--tjq-gold);
+  margin-bottom: 8px;
+}
+#headline-b1859cdf, #headline-b1859cdf p {
+  font-family: 'Cormorant Garamond', Georgia, serif !important;
+  font-size: 38px !important;
+  line-height: 1.16 !important;
+  color: #FAF7F0 !important;
+}
+#text-04051cba, #text-04051cba p {
+  font-family: 'Lora', Georgia, serif !important;
+  font-size: 17px !important;
+  line-height: 1.74 !important;
+  color: #E4DEC9 !important;
+  margin-bottom: 20px !important;
+}
+#row-6d235637, #row-25904e9f {
+  display: inline-block !important;
+  width: auto !important;
+  margin-right: 14px !important;
+  margin-top: 10px !important;
+}
+
+/* About Section 4: Principles & Clear Boundaries */
+#section-0f3bef3d {
+  background-color: var(--tjq-cream) !important;
+  padding-top: 64px !important;
+  padding-bottom: 72px !important;
+}
+#section-0f3bef3d > div {
+  max-width: 880px !important;
+  margin: 0 auto !important;
+  padding-left: 24px !important;
+  padding-right: 24px !important;
+}
+#headline-1119b696::before {
+  content: "PRINCIPLES & BOUNDARIES";
+  display: block;
+  font-family: 'Lora', Georgia, serif;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  color: var(--tjq-gold-deep);
+  margin-bottom: 8px;
+}
+#headline-1119b696, #headline-1119b696 p {
+  font-family: 'Cormorant Garamond', Georgia, serif !important;
+  font-size: 38px !important;
+  line-height: 1.16 !important;
+  color: var(--tjq-ink) !important;
+  margin-bottom: 18px !important;
+}
+#row-27270dfd, #row-0c869ace, #row-080894ad {
+  border-top: 1px solid rgba(185, 138, 66, 0.28) !important;
+  padding-top: 22px !important;
+  margin-top: 18px !important;
+}
+#headline-f76d60dd, #headline-f76d60dd p,
+#headline-e31740cd, #headline-e31740cd p,
+#headline-9fb8d5d0, #headline-9fb8d5d0 p {
+  font-family: 'Cormorant Garamond', Georgia, serif !important;
+  font-size: 27px !important;
+  line-height: 1.22 !important;
+  color: var(--tjq-gold-deep) !important;
+}
+#text-08435624 p, #text-c2011ff9 p, #text-ce7ef62c p {
+  font-family: 'Lora', Georgia, serif !important;
+  font-size: 16.5px !important;
+  line-height: 1.7 !important;
+  color: var(--tjq-charcoal) !important;
+}
+
+/* =========================================================================
+   CONTACT (/contact)
+   ========================================================================= */
+#section-5591d32a {
+  background-color: var(--tjq-cream) !important;
+  padding-top: 64px !important;
+  padding-bottom: 68px !important;
+}
+#section-5591d32a > div {
+  max-width: 780px !important;
+  margin: 0 auto !important;
+  padding-left: 24px !important;
+  padding-right: 24px !important;
+}
+#headline-6fbd32fb, #headline-6fbd32fb p {
+  font-family: 'Cormorant Garamond', Georgia, serif !important;
+  font-size: 36px !important;
+  line-height: 1.18 !important;
+  color: var(--tjq-ink) !important;
+}
+#text-375ef7b9, #text-375ef7b9 p {
+  font-family: 'Lora', Georgia, serif !important;
+  font-size: 16.5px !important;
+  line-height: 1.66 !important;
+  color: #3A3342 !important;
+  margin-bottom: 22px !important;
+}
+#row-77411b73 {
+  background: var(--tjq-ivory) !important;
+  border: 1px solid rgba(185, 138, 66, 0.36) !important;
+  border-radius: 14px !important;
+  padding: 32px 34px !important;
+  box-shadow: 0 10px 28px rgba(26, 24, 34, 0.06) !important;
+}
+#optinform-56824a99 input[type="text"],
+#optinform-56824a99 input[type="email"],
+#optinform-56824a99 textarea {
+  font-family: 'Lora', Georgia, serif !important;
+  font-size: 16px !important;
+  border-radius: 8px !important;
+  border: 1px solid rgba(185, 138, 66, 0.45) !important;
+  background-color: #FFFFFF !important;
+  color: var(--tjq-ink) !important;
+  padding: 13px 15px !important;
+  margin-bottom: 14px !important;
+  width: 100% !important;
+  box-sizing: border-box !important;
+}
+#optinform-56824a99 input:focus,
+#optinform-56824a99 textarea:focus {
+  outline: none !important;
+  border-color: var(--tjq-gold-deep) !important;
+  box-shadow: 0 0 0 3px rgba(216, 176, 106, 0.26) !important;
+}
+#checkbox-3e986d51 {
+  margin: 8px 0 20px 0 !important;
+}
+#checkbox-3e986d51 p {
+  font-family: 'Lora', Georgia, serif !important;
+  font-size: 14.5px !important;
+  line-height: 1.5 !important;
+  color: #4A4252 !important;
+}
+
+/* Contact Section 3: Quick Pathways (Deep Navy) */
+#section-e6d7c9f3 {
+  background: linear-gradient(180deg, #0B1530 0%, #111F40 100%) !important;
+  border-top: 1px solid rgba(216, 176, 106, 0.24) !important;
+  border-bottom: 1px solid rgba(216, 176, 106, 0.24) !important;
+  padding-top: 58px !important;
+  padding-bottom: 62px !important;
+}
+#section-e6d7c9f3 > div {
+  max-width: 860px !important;
+  margin: 0 auto !important;
+  padding-left: 24px !important;
+  padding-right: 24px !important;
+}
+#headline-5bd0563b, #headline-5bd0563b p {
+  font-family: 'Cormorant Garamond', Georgia, serif !important;
+  font-size: 34px !important;
+  line-height: 1.2 !important;
+  color: #FAF7F0 !important;
+  margin-bottom: 16px !important;
+}
+#row-72259726, #row-a728fc46, #row-b7c96e43 {
+  margin-bottom: 12px !important;
+}
+
+/* Contact Section 4: Please Note Callout */
+#section-3ad51214 {
+  background-color: var(--tjq-cream) !important;
+  padding-top: 56px !important;
+  padding-bottom: 64px !important;
+}
+#section-3ad51214 > div {
+  max-width: 820px !important;
+  margin: 0 auto !important;
+  background: var(--tjq-ivory) !important;
+  border: 1px solid rgba(185, 138, 66, 0.30) !important;
+  border-left: 3.5px solid var(--tjq-antique) !important;
+  border-radius: 12px !important;
+  padding: 28px 34px !important;
+}
+#headline-d724daac, #headline-d724daac p {
+  font-family: 'Cormorant Garamond', Georgia, serif !important;
+  font-size: 28px !important;
+  color: var(--tjq-gold-deep) !important;
+}
+#text-a7ea2443, #text-a7ea2443 p {
+  font-family: 'Lora', Georgia, serif !important;
+  font-size: 16px !important;
+  line-height: 1.68 !important;
+  color: #3A3342 !important;
+}
+
+/* =========================================================================
+   LEGAL PAGES: PRIVACY POLICY (#section-755c46c4) & TERMS (#section-e6a5ddec)
+   ========================================================================= */
+#section-755c46c4,
+#section-e6a5ddec {
+  background-color: var(--tjq-cream) !important;
+  padding-top: 58px !important;
+  padding-bottom: 76px !important;
+}
+#section-755c46c4 > div,
+#section-e6a5ddec > div {
+  max-width: 820px !important;
+  margin: 0 auto !important;
+  padding-left: 24px !important;
+  padding-right: 24px !important;
+}
+#section-755c46c4 div[id^="headline-"],
+#section-e6a5ddec div[id^="headline-"] {
+  margin-top: 28px !important;
+  padding-bottom: 8px !important;
+  margin-bottom: 10px !important;
+  border-bottom: 1px solid rgba(185, 138, 66, 0.26) !important;
+}
+#section-755c46c4 div[id^="headline-"] p,
+#section-e6a5ddec div[id^="headline-"] p,
+#section-755c46c4 div[id^="headline-"] h2,
+#section-e6a5ddec div[id^="headline-"] h2,
+#section-755c46c4 div[id^="headline-"],
+#section-e6a5ddec div[id^="headline-"] {
+  font-family: 'Cormorant Garamond', Georgia, serif !important;
+  font-size: 29px !important;
+  line-height: 1.24 !important;
+  font-weight: 500 !important;
+  color: var(--tjq-ink) !important;
+  text-align: left !important;
+}
+#section-755c46c4 div[id^="text-"] p,
+#section-e6a5ddec div[id^="text-"] p {
+  font-family: 'Lora', Georgia, serif !important;
+  font-size: 16.5px !important;
+  line-height: 1.74 !important;
+  color: var(--tjq-charcoal) !important;
+  text-align: left !important;
+}
+a.tjq-inline-link {
+  color: var(--tjq-gold-deep) !important;
+  text-decoration: underline !important;
+  text-underline-offset: 3px !important;
+}
+a.tjq-inline-link:hover {
+  color: var(--tjq-ink) !important;
+}
+
+@media (max-width: 767px) {
+  #section-12215af9,
+  #section-e9194729,
+  #section-40d99003,
+  #section-9c6f2048,
+  #section-126ac7d4,
+  #section-51f35ab8 {
+    padding-top: 44px !important;
+    padding-bottom: 44px !important;
+  }
+  #section-cbc24b16 > div,
+  #section-ecc23762 > div,
+  #section-3ad51214 > div,
+  #row-77411b73 {
+    padding: 26px 22px !important;
+  }
+  #row-9e4a9b0d { padding: 22px 20px 6px 20px !important; }
+  #row-3ea13bc8 { padding: 4px 20px 22px 20px !important; }
+}
