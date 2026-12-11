@@ -1,5 +1,8 @@
-document.addEventListener("DOMContentLoaded", function () {
+(function () {
   if (window.location.pathname.indexOf("/dashboard/") !== -1) return;
+
+  function runEnhancements() {
+    if (window.location.pathname.indexOf("/dashboard/") !== -1) return;
 
   // 1. Highlight active navigation link
   var path = window.location.pathname.replace(/\/+$/, "") || "/";
@@ -91,4 +94,17 @@ document.addEventListener("DOMContentLoaded", function () {
     var termsHref = isStaging ? "/terms-and-conditions" : "/terms";
     p.innerHTML = '<a href="/contact">Contact</a> &nbsp;·&nbsp; <a href="' + privHref + '">Privacy Policy</a> &nbsp;·&nbsp; <a href="' + termsHref + '">Terms &amp; Conditions</a>';
   }
-});
+  }
+
+  function schedule() {
+    // Run after Next.js/React hydration completes so zero #418/#423 mismatches ever occur
+    setTimeout(runEnhancements, 120);
+    setTimeout(runEnhancements, 600);
+  }
+
+  if (document.readyState === "complete") {
+    schedule();
+  } else {
+    window.addEventListener("load", schedule);
+  }
+})();

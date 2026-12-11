@@ -256,6 +256,9 @@ img[src=""] {
     flex-direction: column !important;
     height: 100% !important;
   }
+  #row-b87c8370, #row-ceb55f74, #row-54b766ee {
+    min-height: 540px !important;
+  }
 }
 #row-b87c8370, #row-ceb55f74, #row-54b766ee {
   background: linear-gradient(180deg, #11203F 0%, #0C1833 100%) !important;
@@ -424,6 +427,7 @@ picture:has(> #image-34aeb8cb),
 picture:has(> #image-fcd61c8c) {
   height: auto !important;
   max-height: none !important;
+  padding-bottom: 0 !important;
   display: block !important;
 }
 #image-721aaf40, #image-34aeb8cb, #image-fcd61c8c {
@@ -821,6 +825,7 @@ picture:has(> #image-6e3a810e),
 picture:has(> #image-a5b1f5d5) {
   height: auto !important;
   max-height: none !important;
+  padding-bottom: 0 !important;
   display: block !important;
 }
 #image-8d4fb7f4, #image-6e3a810e, #image-a5b1f5d5 {
