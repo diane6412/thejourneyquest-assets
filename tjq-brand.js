@@ -16,19 +16,6 @@ document.addEventListener("DOMContentLoaded", function () {
     } catch (e) {}
   });
 
-  // 1b. Ensure content images load eagerly on mobile & clean empty placeholder <img>
-  document.querySelectorAll("img").forEach(function (img) {
-    var rawSrc = (img.getAttribute("src") || "").trim();
-    if (!rawSrc) {
-      img.remove();
-      return;
-    }
-    if (img.getAttribute("loading") === "lazy") {
-      img.setAttribute("loading", "eager");
-      img.loading = "eager";
-    }
-  });
-
   // 2. Editorial italic accents matching mockup & brand voice
   function italicize(id, phrase) {
     var el = document.getElementById(id);
