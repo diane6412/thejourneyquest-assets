@@ -245,6 +245,12 @@ section[id^="section-"] div[id^="row-"],
     flex-direction: column !important;
     margin: 0 !important;
   }
+  #row-5eea6219 > div > div {
+    flex: 1 1 auto !important;
+    display: flex !important;
+    flex-direction: column !important;
+    height: 100% !important;
+  }
 }
 #row-b87c8370, #row-ceb55f74, #row-54b766ee {
   background: linear-gradient(180deg, #11203F 0%, #0C1833 100%) !important;
@@ -407,7 +413,8 @@ section[id^="section-"] div[id^="row-"],
 
 #image-721aaf40, #image-34aeb8cb, #image-fcd61c8c {
   width: 100% !important;
-  aspect-ratio: 2 / 1 !important;
+  height: auto !important;
+  aspect-ratio: 16 / 10 !important;
   object-fit: cover !important;
   border-radius: 10px !important;
   border: 1px solid rgba(185, 138, 66, 0.25) !important;
@@ -792,13 +799,16 @@ footer:has(#websitefooter-4212c176) {
 }
 #image-8d4fb7f4, #image-6e3a810e, #image-a5b1f5d5 {
   width: 100% !important;
+  height: auto !important;
   aspect-ratio: 16 / 10 !important;
   object-fit: cover !important;
   border-bottom: 1px solid rgba(185, 138, 66, 0.28) !important;
   display: block !important;
+  margin-bottom: 14px !important;
 }
 #text-3b4143f4, #text-499c87f2, #text-cd7a64c4 {
-  padding: 20px 22px 6px 22px !important;
+  margin-top: 8px !important;
+  padding: 16px 22px 6px 22px !important;
 }
 #text-3b4143f4 p, #text-499c87f2 p, #text-cd7a64c4 p {
   font-family: 'Cormorant Garamond', Georgia, serif !important;

@@ -6,12 +6,27 @@ document.addEventListener("DOMContentLoaded", function () {
   var navLinks = document.querySelectorAll("#menu-53f79670 a");
   navLinks.forEach(function (a) {
     try {
-      var lp = new URL(a.href, window.location.origin).pathname.replace(/\/+$/, "") || "/";
+      var u = new URL(a.href, window.location.origin);
+      if (u.origin !== window.location.origin) return;
+      var lp = u.pathname.replace(/\/+$/, "") || "/";
       var isHome = (path === "/" || path.indexOf("/-6b1b467ea1099") === 0) && (lp === "/" || lp.indexOf("/-6b1b467ea1099") === 0);
       if (isHome || (lp !== "/" && path === lp)) {
         a.classList.add("tjq-nav-active");
       }
     } catch (e) {}
+  });
+
+  // 1b. Ensure content images load eagerly on mobile & clean empty placeholder <img>
+  document.querySelectorAll("img").forEach(function (img) {
+    var rawSrc = (img.getAttribute("src") || "").trim();
+    if (!rawSrc) {
+      img.remove();
+      return;
+    }
+    if (img.getAttribute("loading") === "lazy") {
+      img.setAttribute("loading", "eager");
+      img.loading = "eager";
+    }
   });
 
   // 2. Editorial italic accents matching mockup & brand voice
