@@ -71,7 +71,7 @@ section[id^="section-"] div[id^="row-"],
   width: 36px;
   height: 36px;
   flex-shrink: 0;
-  background: url("https://diane6412.github.io/thejourneyquest-assets/img/logo-compass-gold.png") center/contain no-repeat;
+  background: url("https://cdn.jsdelivr.net/gh/diane6412/thejourneyquest-assets@v3/img/logo-compass-gold.png") center/contain no-repeat;
 }
 #menu-53f79670 a {
   font-family: 'Lora', Georgia, serif !important;
@@ -103,7 +103,7 @@ section[id^="section-"] div[id^="row-"],
   background-color: var(--tjq-navy) !important;
   background-image:
     linear-gradient(90deg, rgba(11,21,48,0.48) 0%, rgba(11,21,48,0.22) 36%, rgba(11,21,48,0.0) 58%),
-    url("https://diane6412.github.io/thejourneyquest-assets/img/hero-desktop.jpg") !important;
+    url("https://cdn.jsdelivr.net/gh/diane6412/thejourneyquest-assets@v3/img/hero-desktop.jpg") !important;
   background-size: cover !important;
   background-position: 78% 50% !important;
   background-repeat: no-repeat !important;
@@ -171,7 +171,7 @@ section[id^="section-"] div[id^="row-"],
   #section-bfb05ca6 {
     background-image:
       linear-gradient(180deg, rgba(11,21,48,0.56) 0%, rgba(11,21,48,0.26) 44%, rgba(11,21,48,0.0) 70%),
-      url("https://diane6412.github.io/thejourneyquest-assets/img/hero-mobile.jpg") !important;
+      url("https://cdn.jsdelivr.net/gh/diane6412/thejourneyquest-assets@v3/img/hero-mobile.jpg") !important;
     background-position: center bottom !important;
     min-height: 600px !important;
     align-items: flex-start !important;
@@ -286,9 +286,9 @@ section[id^="section-"] div[id^="row-"],
   background-position: 24px 24px !important;
   background-size: 40px 40px !important;
 }
-#text-064b4498 { background-image: url("https://diane6412.github.io/thejourneyquest-assets/img/icon-book-gold.png") !important; }
-#text-b51cc0fb { background-image: url("https://diane6412.github.io/thejourneyquest-assets/img/icon-compass-gold.png") !important; }
-#text-6f9968dd { background-image: url("https://diane6412.github.io/thejourneyquest-assets/img/icon-circles-gold.png") !important; }
+#text-064b4498 { background-image: url("https://cdn.jsdelivr.net/gh/diane6412/thejourneyquest-assets@v3/img/icon-book-gold.png") !important; }
+#text-b51cc0fb { background-image: url("https://cdn.jsdelivr.net/gh/diane6412/thejourneyquest-assets@v3/img/icon-compass-gold.png") !important; }
+#text-6f9968dd { background-image: url("https://cdn.jsdelivr.net/gh/diane6412/thejourneyquest-assets@v3/img/icon-circles-gold.png") !important; }
 
 #text-064b4498::before, #text-b51cc0fb::before, #text-6f9968dd::before {
   display: block;
@@ -457,7 +457,7 @@ footer:has(#websitefooter-4212c176) {
   background-color: var(--tjq-navy) !important;
   background-image:
     linear-gradient(180deg, rgba(11,21,48,0.52) 0%, rgba(11,21,48,0.20) 54%, rgba(11,21,48,0.48) 100%),
-    url("https://diane6412.github.io/thejourneyquest-assets/img/footer-horizon.jpg") !important;
+    url("https://cdn.jsdelivr.net/gh/diane6412/thejourneyquest-assets@v3/img/footer-horizon.jpg") !important;
   background-size: cover !important;
   background-position: center bottom !important;
   background-repeat: no-repeat !important;
@@ -476,7 +476,7 @@ footer:has(#websitefooter-4212c176) {
   width: 44px;
   height: 44px;
   margin: 0 auto 14px auto;
-  background: url("https://diane6412.github.io/thejourneyquest-assets/img/icon-envelope-gold.png") center/contain no-repeat;
+  background: url("https://cdn.jsdelivr.net/gh/diane6412/thejourneyquest-assets@v3/img/icon-envelope-gold.png") center/contain no-repeat;
 }
 #text-90c301a0, #text-90c301a0 p, #text-90c301a0 span {
   font-family: 'Cormorant Garamond', Georgia, serif !important;
