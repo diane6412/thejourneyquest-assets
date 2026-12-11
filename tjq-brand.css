@@ -791,17 +791,30 @@ footer:has(#websitefooter-4212c176) {
   margin-bottom: 24px !important;
   text-align: left !important;
 }
-@media (min-width: 768px) {
-  #row-c1ac4465 {
-    display: flex !important;
-    align-items: stretch !important;
+#section-a211b139 > div {
+  max-width: 1220px !important;
+}
+#row-c1ac4465 {
+  display: grid !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  gap: 22px !important;
+  align-items: stretch !important;
+}
+#row-c1ac4465:has(> div:nth-child(4)) {
+  grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+}
+@media (max-width: 1099px) {
+  #row-c1ac4465,
+  #row-c1ac4465:has(> div:nth-child(4)) {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
     gap: 24px !important;
   }
-  #row-c1ac4465 > div {
-    flex: 1 1 0% !important;
-    display: flex !important;
-    flex-direction: column !important;
-    margin: 0 !important;
+}
+@media (max-width: 767px) {
+  #row-c1ac4465,
+  #row-c1ac4465:has(> div:nth-child(4)) {
+    grid-template-columns: 1fr !important;
+    gap: 20px !important;
   }
 }
 #row-c1ac4465 > div {
@@ -810,26 +823,32 @@ footer:has(#websitefooter-4212c176) {
   border-radius: 14px !important;
   overflow: hidden !important;
   padding: 0 0 24px 0 !important;
+  margin: 0 !important;
+  display: flex !important;
+  flex-direction: column !important;
+  height: 100% !important;
+  box-sizing: border-box !important;
   box-shadow: 0 8px 26px rgba(26, 24, 34, 0.06) !important;
   transition: transform 0.25s ease, border-color 0.25s ease !important;
-  margin-bottom: 20px !important;
 }
 #row-c1ac4465 > div:hover {
   transform: translateY(-2px);
   border-color: rgba(185, 138, 66, 0.65) !important;
 }
-div:has(> picture > #image-8d4fb7f4),
-div:has(> picture > #image-6e3a810e),
-div:has(> picture > #image-a5b1f5d5),
-picture:has(> #image-8d4fb7f4),
-picture:has(> #image-6e3a810e),
-picture:has(> #image-a5b1f5d5) {
+#row-c1ac4465 > div > div {
+  display: flex !important;
+  flex-direction: column !important;
+  flex: 1 1 auto !important;
+  height: 100% !important;
+}
+#row-c1ac4465 div:has(> picture > img),
+#row-c1ac4465 picture {
   height: auto !important;
   max-height: none !important;
   padding-bottom: 0 !important;
   display: block !important;
 }
-#image-8d4fb7f4, #image-6e3a810e, #image-a5b1f5d5 {
+#row-c1ac4465 img {
   width: 100% !important;
   height: auto !important;
   aspect-ratio: 16 / 10 !important;
@@ -837,28 +856,74 @@ picture:has(> #image-a5b1f5d5) {
   border-bottom: 1px solid rgba(185, 138, 66, 0.28) !important;
   display: block !important;
 }
-#text-3b4143f4, #text-499c87f2, #text-cd7a64c4 {
+#row-c1ac4465 div[id^="text-"]:first-of-type,
+#row-c1ac4465 div[id^="headline-"] {
   margin-top: 0 !important;
   padding: 20px 22px 6px 22px !important;
 }
-#text-3b4143f4 p, #text-499c87f2 p, #text-cd7a64c4 p {
+#row-c1ac4465 div[id^="text-"]:first-of-type p,
+#row-c1ac4465 div[id^="headline-"] p,
+#row-c1ac4465 div[id^="headline-"] h3 {
   font-family: 'Cormorant Garamond', Georgia, serif !important;
-  font-size: 26px !important;
+  font-size: 23px !important;
   line-height: 1.2 !important;
   font-weight: 600 !important;
   color: var(--tjq-ink) !important;
   text-align: left !important;
   margin: 0 !important;
 }
-#text-8d5a53bb, #text-bdc58fef, #text-3bf9e4b3 {
-  padding: 6px 22px 0 22px !important;
+#row-c1ac4465 div[id^="text-"]:not(:first-of-type) {
+  padding: 6px 22px 18px 22px !important;
+  flex: 1 1 auto !important;
 }
-#text-8d5a53bb p, #text-bdc58fef p, #text-3bf9e4b3 p {
+#row-c1ac4465 div[id^="text-"]:not(:first-of-type) p {
   font-family: 'Lora', Georgia, serif !important;
-  font-size: 15.5px !important;
-  line-height: 1.62 !important;
+  font-size: 14.5px !important;
+  line-height: 1.6 !important;
   color: #3A3342 !important;
   text-align: left !important;
+  margin: 0 !important;
+}
+/* Native Systeme.io CTA buttons inside Learn & Explore cards: aligned bottom, compact pill */
+#row-c1ac4465 div:has(> [id^="button-"]) {
+  margin-top: auto !important;
+  padding: 0 22px !important;
+  text-align: left !important;
+}
+#row-c1ac4465 [id^="button-"] {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: auto !important;
+  min-width: 176px !important;
+  max-width: 100% !important;
+  padding: 10px 22px !important;
+  border-radius: 999px !important;
+  background: linear-gradient(135deg, #ECCD8E 0%, #D8B06A 55%, #C5974E 100%) !important;
+  color: #0B1530 !important;
+  border: 1px solid #DFB970 !important;
+  font-family: 'Lora', Georgia, serif !important;
+  font-size: 14.5px !important;
+  font-weight: 500 !important;
+  line-height: 1.25 !important;
+  text-decoration: none !important;
+  box-shadow: 0 5px 16px rgba(133, 92, 28, 0.16) !important;
+  transition: transform 0.2s ease, box-shadow 0.2s ease !important;
+}
+#row-c1ac4465 [id^="button-"]:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 8px 20px rgba(185, 138, 66, 0.34) !important;
+}
+/* 4th card (The Oracle Speaks — Paid) distinct deep navy + gold pill button */
+#row-c1ac4465 > div:nth-child(4) [id^="button-"] {
+  background: linear-gradient(180deg, #132245 0%, #0B1530 100%) !important;
+  color: #FAF7F0 !important;
+  border: 1px solid rgba(216, 176, 106, 0.68) !important;
+  box-shadow: 0 6px 18px rgba(11, 21, 48, 0.22) !important;
+}
+#row-c1ac4465 > div:nth-child(4) [id^="button-"]:hover {
+  background: linear-gradient(180deg, #1A2D59 0%, #101E42 100%) !important;
+  border-color: #E8C784 !important;
 }
 
 /* Learn Section 3: Courses & Guides (Deep Navy Band) */
@@ -1410,9 +1475,9 @@ a.tjq-inline-link:hover {
 }
 
 /* =========================================================================
-   v5: HOME FREE TOOLS LEAD-MAGNET STRIP (DIRECTLY UNDER HERO)
+   v6: NATIVE HOME LEAD-MAGNET SECTION (ANY NATIVE SECTION PLACED UNDER HERO)
    ========================================================================= */
-#tjq-home-free-tools {
+div:has(> #section-bfb05ca6) + div > section:not(#section-3b390cd5) {
   background: linear-gradient(180deg, #EFE9DD 0%, #F6F1E8 100%) !important;
   border-top: 1px solid rgba(216, 176, 106, 0.34) !important;
   border-bottom: 1px solid rgba(185, 138, 66, 0.24) !important;
@@ -1420,263 +1485,120 @@ a.tjq-inline-link:hover {
   width: 100% !important;
   box-sizing: border-box !important;
 }
-#tjq-home-free-tools .tjq-ft-inner {
-  max-width: 1140px;
-  margin: 0 auto;
-  padding: 0 24px;
-  box-sizing: border-box;
+div:has(> #section-bfb05ca6) + div > section:not(#section-3b390cd5) > div {
+  max-width: 1140px !important;
+  margin: 0 auto !important;
+  padding: 0 24px !important;
+  box-sizing: border-box !important;
 }
-#tjq-home-free-tools .tjq-ft-header {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: flex-end;
-  justify-content: space-between;
-  gap: 16px 28px;
-  margin-bottom: 30px;
-  padding-bottom: 18px;
-  border-bottom: 1px solid rgba(185, 138, 66, 0.30);
+div:has(> #section-bfb05ca6) + div > section:not(#section-3b390cd5) > div > div:not(:has(> div[id^="row-"]:has(> div + div))) [id^="headline-"] p,
+div:has(> #section-bfb05ca6) + div > section:not(#section-3b390cd5) > div > div:not(:has(> div[id^="row-"]:has(> div + div))) [id^="headline-"] h2 {
+  font-family: 'Cormorant Garamond', Georgia, serif !important;
+  font-size: clamp(2rem, 3.2vw, 2.6rem) !important;
+  line-height: 1.14 !important;
+  font-weight: 500 !important;
+  color: var(--tjq-ink) !important;
+  text-align: left !important;
 }
-#tjq-home-free-tools .tjq-ft-eyebrow {
-  display: block;
-  font-family: 'Lora', Georgia, serif;
-  font-size: 12px;
-  font-weight: 600;
-  letter-spacing: 0.18em;
-  text-transform: uppercase;
-  color: var(--tjq-gold-deep);
-  margin: 0 0 8px 0;
+div:has(> #section-bfb05ca6) + div > section:not(#section-3b390cd5) div[id^="row-"]:has(> div + div) {
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  gap: 28px !important;
+  align-items: stretch !important;
 }
-#tjq-home-free-tools .tjq-ft-heading {
-  font-family: 'Cormorant Garamond', Georgia, serif;
-  font-size: clamp(2rem, 3.2vw, 2.6rem);
-  line-height: 1.12;
-  font-weight: 500;
-  color: var(--tjq-ink);
-  margin: 0;
-}
-#tjq-home-free-tools .tjq-ft-heading em {
-  font-style: italic;
-  font-weight: 400;
-}
-#tjq-home-free-tools .tjq-ft-sub {
-  font-family: 'Lora', Georgia, serif;
-  font-size: 15.5px;
-  line-height: 1.6;
-  color: #3E3647;
-  max-width: 440px;
-  margin: 0;
-}
-#tjq-home-free-tools .tjq-ft-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 28px;
-  align-items: stretch;
-}
-
-/* =========================================================================
-   v5: SHARED TOOL CARD DESIGN (HOME LEAD MAGNETS + LEARN 4-CARD GRID)
-   ========================================================================= */
-.tjq-tool-card {
+div:has(> #section-bfb05ca6) + div > section:not(#section-3b390cd5) div[id^="row-"]:has(> div + div) > div {
   background: var(--tjq-ivory) !important;
   border: 1px solid rgba(185, 138, 66, 0.36) !important;
   border-radius: 14px !important;
   overflow: hidden !important;
+  padding: 0 0 24px 0 !important;
+  margin: 0 !important;
   display: flex !important;
   flex-direction: column !important;
   height: 100% !important;
   box-sizing: border-box !important;
   box-shadow: 0 10px 28px rgba(26, 24, 34, 0.06) !important;
-  transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease !important;
+  transition: transform 0.25s ease, border-color 0.25s ease !important;
 }
-.tjq-tool-card:hover {
+div:has(> #section-bfb05ca6) + div > section:not(#section-3b390cd5) div[id^="row-"]:has(> div + div) > div:hover {
   transform: translateY(-2px);
   border-color: rgba(185, 138, 66, 0.72) !important;
-  box-shadow: 0 14px 34px rgba(26, 24, 34, 0.10) !important;
 }
-.tjq-tool-card--paid {
-  border-color: rgba(11, 21, 48, 0.28) !important;
-  background: linear-gradient(180deg, #FAF7F0 0%, #F4EFE3 100%) !important;
-}
-.tjq-tool-media {
-  position: relative;
-  width: 100%;
-  aspect-ratio: 16 / 10;
-  overflow: hidden;
-  border-bottom: 1px solid rgba(185, 138, 66, 0.28);
-  background: var(--tjq-navy);
-  flex-shrink: 0;
-}
-.tjq-tool-media img {
-  width: 100% !important;
+div:has(> #section-bfb05ca6) + div > section:not(#section-3b390cd5) div[id^="row-"]:has(> div + div) > div > div {
+  display: flex !important;
+  flex-direction: column !important;
+  flex: 1 1 auto !important;
   height: 100% !important;
+}
+div:has(> #section-bfb05ca6) + div > section:not(#section-3b390cd5) img {
+  width: 100% !important;
+  height: auto !important;
+  aspect-ratio: 16 / 10 !important;
   object-fit: cover !important;
+  border-bottom: 1px solid rgba(185, 138, 66, 0.28) !important;
   display: block !important;
-  transition: transform 0.4s ease;
 }
-.tjq-tool-card:hover .tjq-tool-media img {
-  transform: scale(1.025);
+div:has(> #section-bfb05ca6) + div > section:not(#section-3b390cd5) div[id^="row-"]:has(> div + div) div[id^="text-"]:first-of-type,
+div:has(> #section-bfb05ca6) + div > section:not(#section-3b390cd5) div[id^="row-"]:has(> div + div) div[id^="headline-"] {
+  padding: 20px 24px 6px 24px !important;
 }
-.tjq-tool-badge {
-  position: absolute;
-  top: 12px;
-  left: 12px;
-  display: inline-flex;
-  align-items: center;
-  padding: 4px 11px;
-  border-radius: 999px;
-  font-family: 'Lora', Georgia, serif;
-  font-size: 10.5px;
-  font-weight: 600;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
-  line-height: 1.2;
-  backdrop-filter: blur(6px);
+div:has(> #section-bfb05ca6) + div > section:not(#section-3b390cd5) div[id^="row-"]:has(> div + div) div[id^="text-"]:first-of-type p,
+div:has(> #section-bfb05ca6) + div > section:not(#section-3b390cd5) div[id^="row-"]:has(> div + div) div[id^="headline-"] p {
+  font-family: 'Cormorant Garamond', Georgia, serif !important;
+  font-size: 26px !important;
+  line-height: 1.18 !important;
+  font-weight: 600 !important;
+  color: var(--tjq-ink) !important;
+  text-align: left !important;
+  margin: 0 !important;
 }
-.tjq-tool-badge--free {
-  background: rgba(250, 247, 240, 0.94);
-  color: var(--tjq-gold-deep);
-  border: 1px solid rgba(185, 138, 66, 0.45);
+div:has(> #section-bfb05ca6) + div > section:not(#section-3b390cd5) div[id^="row-"]:has(> div + div) div[id^="text-"]:not(:first-of-type) {
+  padding: 6px 24px 20px 24px !important;
+  flex: 1 1 auto !important;
 }
-.tjq-tool-badge--paid {
-  background: rgba(11, 21, 48, 0.92);
-  color: var(--tjq-gold);
-  border: 1px solid rgba(216, 176, 106, 0.62);
+div:has(> #section-bfb05ca6) + div > section:not(#section-3b390cd5) div[id^="row-"]:has(> div + div) div[id^="text-"]:not(:first-of-type) p {
+  font-family: 'Lora', Georgia, serif !important;
+  font-size: 15.5px !important;
+  line-height: 1.62 !important;
+  color: #3A3342 !important;
+  text-align: left !important;
+  margin: 0 !important;
 }
-.tjq-tool-body {
-  padding: 20px 22px 24px 22px;
-  display: flex;
-  flex-direction: column;
-  flex: 1 1 auto;
+/* Compact, balanced pill CTA buttons on Home lead-magnet cards (never stretched full width) */
+div:has(> #section-bfb05ca6) + div > section:not(#section-3b390cd5) div:has(> [id^="button-"]) {
+  margin-top: auto !important;
+  padding: 0 24px !important;
+  text-align: left !important;
 }
-.tjq-tool-kicker {
-  display: block;
-  font-family: 'Lora', Georgia, serif;
-  font-size: 11px;
-  font-weight: 600;
-  letter-spacing: 0.15em;
-  text-transform: uppercase;
-  color: var(--tjq-gold-deep);
-  margin: 0 0 6px 0;
-}
-.tjq-tool-title {
-  font-family: 'Cormorant Garamond', Georgia, serif;
-  font-size: 24px;
-  line-height: 1.18;
-  font-weight: 600;
-  color: var(--tjq-ink);
-  margin: 0 0 10px 0;
-  text-align: left;
-}
-.tjq-tool-desc {
-  font-family: 'Lora', Georgia, serif;
-  font-size: 15px;
-  line-height: 1.62;
-  color: #3A3342;
-  margin: 0 0 22px 0;
-  flex: 1 1 auto;
-  text-align: left;
-}
-.tjq-tool-cta-wrap {
-  margin-top: auto;
-}
-.tjq-tool-btn {
+div:has(> #section-bfb05ca6) + div > section:not(#section-3b390cd5) [id^="button-"] {
   display: inline-flex !important;
   align-items: center !important;
   justify-content: center !important;
-  width: 100% !important;
-  box-sizing: border-box !important;
+  width: auto !important;
+  min-width: 190px !important;
+  max-width: 250px !important;
+  padding: 11px 26px !important;
   border-radius: 999px !important;
-  padding: 12px 18px !important;
-  font-family: 'Lora', Georgia, serif !important;
-  font-size: 14.5px !important;
-  font-weight: 500 !important;
-  line-height: 1.25 !important;
-  text-decoration: none !important;
-  text-align: center !important;
-  cursor: pointer !important;
-  transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease, border-color 0.2s ease !important;
-}
-.tjq-tool-btn--primary {
   background: linear-gradient(135deg, #ECCD8E 0%, #D8B06A 55%, #C5974E 100%) !important;
   color: #0B1530 !important;
   border: 1px solid #DFB970 !important;
+  font-family: 'Lora', Georgia, serif !important;
+  font-size: 15px !important;
+  font-weight: 500 !important;
+  line-height: 1.25 !important;
+  text-decoration: none !important;
   box-shadow: 0 5px 16px rgba(133, 92, 28, 0.16) !important;
+  transition: transform 0.2s ease, box-shadow 0.2s ease !important;
 }
-.tjq-tool-btn--primary:hover {
+div:has(> #section-bfb05ca6) + div > section:not(#section-3b390cd5) [id^="button-"]:hover {
   transform: translateY(-1px);
   box-shadow: 0 8px 22px rgba(185, 138, 66, 0.34) !important;
 }
-.tjq-tool-btn--paid {
-  background: linear-gradient(180deg, #132245 0%, #0B1530 100%) !important;
-  color: #FAF7F0 !important;
-  border: 1px solid rgba(216, 176, 106, 0.68) !important;
-  box-shadow: 0 6px 18px rgba(11, 21, 48, 0.22) !important;
-}
-.tjq-tool-btn--paid:hover {
-  background: linear-gradient(180deg, #1A2D59 0%, #101E42 100%) !important;
-  border-color: #E8C784 !important;
-  transform: translateY(-1px);
-}
-.tjq-tool-btn--soon {
-  background: rgba(250, 247, 240, 0.9) !important;
-  color: #0B1530 !important;
-  border: 1.5px solid rgba(185, 138, 66, 0.72) !important;
-}
-.tjq-tool-btn--soon:hover {
-  background: rgba(216, 176, 106, 0.16) !important;
-  border-color: var(--tjq-gold-deep) !important;
-  transform: translateY(-1px);
-}
-.tjq-tool-note {
-  display: block;
-  margin-top: 8px;
-  font-family: 'Lora', Georgia, serif;
-  font-size: 12px;
-  font-style: italic;
-  color: var(--tjq-gold-deep);
-  text-align: center;
-}
-
-/* =========================================================================
-   v5: LEARN & EXPLORE (/learn) — 4-CARD EQUAL-HEIGHT GRID OVERRIDE
-   ========================================================================= */
-#section-a211b139 > div {
-  max-width: 1220px !important;
-}
-#row-c1ac4465.tjq-tools-grid-4 {
-  display: grid !important;
-  grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
-  gap: 22px !important;
-  align-items: stretch !important;
-  padding: 0 !important;
-  margin: 0 !important;
-}
-#row-c1ac4465.tjq-tools-grid-4 > .tjq-tool-card {
-  margin: 0 !important;
-  padding: 0 !important;
-  width: 100% !important;
-  max-width: none !important;
-}
-#row-c1ac4465.tjq-tools-grid-4 .tjq-tool-title {
-  font-size: 22.5px;
-}
-#row-c1ac4465.tjq-tools-grid-4 .tjq-tool-desc {
-  font-size: 14.5px;
-  line-height: 1.6;
-}
-
-@media (max-width: 1099px) {
-  #row-c1ac4465.tjq-tools-grid-4 {
-    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
-    gap: 24px !important;
-  }
-}
 @media (max-width: 767px) {
-  #tjq-home-free-tools {
+  div:has(> #section-bfb05ca6) + div > section:not(#section-3b390cd5) {
     padding: 44px 0 48px 0 !important;
   }
-  #tjq-home-free-tools .tjq-ft-grid,
-  #row-c1ac4465.tjq-tools-grid-4 {
+  div:has(> #section-bfb05ca6) + div > section:not(#section-3b390cd5) div[id^="row-"]:has(> div + div) {
     grid-template-columns: 1fr !important;
     gap: 20px !important;
   }
