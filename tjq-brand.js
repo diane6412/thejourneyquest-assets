@@ -4,6 +4,11 @@
   function runEnhancements() {
     if (window.location.pathname.indexOf("/dashboard/") !== -1) return;
 
+    // 0. Normalize any cached Home staging href to root /
+    document.querySelectorAll('a[href="/-6b1b467ea1099"]').forEach(function (a) {
+      a.setAttribute("href", "/");
+    });
+
   // 1. Highlight active navigation link
   var path = window.location.pathname.replace(/\/+$/, "") || "/";
   var navLinks = document.querySelectorAll("#menu-53f79670 a");
