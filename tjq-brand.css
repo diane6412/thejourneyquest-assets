@@ -1475,43 +1475,143 @@ a.tjq-inline-link:hover {
 }
 
 /* =========================================================================
-   v6: NATIVE HOME LEAD-MAGNET SECTION (ANY NATIVE SECTION PLACED UNDER HERO)
+   v7: NATIVE LEAD-MAGNET & TOOLS CARD SECTIONS
+   - Home (#section-4052091e): 2-card row (#row-8266fa15)
+   - Learn & Explore (#section-e1aec9a9): 2x2 card rows (#row-a3f057c8, #row-a5f89c10)
    ========================================================================= */
+.tjq-kicker--paid {
+  color: var(--tjq-navy) !important;
+  font-weight: 700 !important;
+}
+
+/* Section bands */
+#section-4052091e,
 div:has(> #section-bfb05ca6) + div > section:not(#section-3b390cd5) {
   background: linear-gradient(180deg, #EFE9DD 0%, #F6F1E8 100%) !important;
   border-top: 1px solid rgba(216, 176, 106, 0.34) !important;
   border-bottom: 1px solid rgba(185, 138, 66, 0.24) !important;
-  padding: 58px 0 64px 0 !important;
+  padding: 56px 0 64px 0 !important;
   width: 100% !important;
   box-sizing: border-box !important;
 }
+#section-e1aec9a9,
+div:has(> #section-12215af9) + div > section:not(#section-2b3e5999) {
+  background-color: var(--tjq-cream) !important;
+  padding: 60px 0 72px 0 !important;
+  width: 100% !important;
+  box-sizing: border-box !important;
+}
+
+/* Shared centered inner container */
+#section-4052091e > div,
+#section-e1aec9a9 > div,
 div:has(> #section-bfb05ca6) + div > section:not(#section-3b390cd5) > div {
-  max-width: 1140px !important;
+  max-width: 1120px !important;
   margin: 0 auto !important;
   padding: 0 24px !important;
   box-sizing: border-box !important;
 }
-div:has(> #section-bfb05ca6) + div > section:not(#section-3b390cd5) > div > div:not(:has(> div[id^="row-"]:has(> div + div))) [id^="headline-"] p,
-div:has(> #section-bfb05ca6) + div > section:not(#section-3b390cd5) > div > div:not(:has(> div[id^="row-"]:has(> div + div))) [id^="headline-"] h2 {
+
+/* Transparent editorial Header Rows (no white card box, zero extra template margin) */
+#row-bf4bbe89,
+#row-dccb9804,
+#row-7b520915,
+#row-da2a4983,
+#row-bf4bbe89 > div,
+#row-bf4bbe89 > div > div,
+#row-dccb9804 > div,
+#row-7b520915 > div,
+#row-7b520915 > div > div,
+#row-da2a4983 > div {
+  display: block !important;
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  grid-column: auto !important;
+  width: 100% !important;
+}
+
+/* Editorial gold eyebrows above native section titles */
+#text-aafbb81f::before {
+  content: "FREE SYMBOLIC CALCULATORS";
+  display: block;
+  font-family: 'Lora', Georgia, serif;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  color: var(--tjq-gold-deep);
+  margin-bottom: 8px;
+}
+#text-2d032a13::before {
+  content: "SYMBOLIC UTILITIES";
+  display: block;
+  font-family: 'Lora', Georgia, serif;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  color: var(--tjq-gold-deep);
+  margin-bottom: 8px;
+}
+
+/* Section Header Titles & Subtitles */
+#row-dccb9804 > div > div,
+#row-da2a4983 > div > div {
+  margin: 0 !important;
+  padding: 0 !important;
+}
+#text-aafbb81f, #text-aafbb81f p,
+#text-2d032a13, #text-2d032a13 p {
   font-family: 'Cormorant Garamond', Georgia, serif !important;
-  font-size: clamp(2rem, 3.2vw, 2.6rem) !important;
+  font-size: clamp(2rem, 3.2vw, 2.55rem) !important;
   line-height: 1.14 !important;
   font-weight: 500 !important;
   color: var(--tjq-ink) !important;
   text-align: left !important;
+  margin: 0 0 10px 0 !important;
+  padding: 0 !important;
 }
-div:has(> #section-bfb05ca6) + div > section:not(#section-3b390cd5) div[id^="row-"]:has(> div + div) {
+#text-fda573f1, #text-fda573f1 p,
+#text-86bc0429, #text-86bc0429 p {
+  font-family: 'Lora', Georgia, serif !important;
+  font-size: 16.5px !important;
+  line-height: 1.64 !important;
+  color: #3E3647 !important;
+  max-width: 700px !important;
+  text-align: left !important;
+  margin: 0 0 30px 0 !important;
+  padding: 0 !important;
+}
+
+/* 2-column equal-width card rows (resets Systeme.io 12-track spans) */
+#row-8266fa15,
+#row-a3f057c8,
+#row-a5f89c10 {
   display: grid !important;
   grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
   gap: 28px !important;
   align-items: stretch !important;
+  padding: 0 !important;
+  margin: 0 !important;
 }
-div:has(> #section-bfb05ca6) + div > section:not(#section-3b390cd5) div[id^="row-"]:has(> div + div) > div {
+#row-a5f89c10 {
+  margin-top: 28px !important;
+}
+
+/* Card outer shells */
+#row-8266fa15 > div,
+#row-a3f057c8 > div,
+#row-a5f89c10 > div {
+  grid-column: auto !important;
+  grid-row: auto !important;
+  width: auto !important;
+  min-width: 0 !important;
   background: var(--tjq-ivory) !important;
   border: 1px solid rgba(185, 138, 66, 0.36) !important;
   border-radius: 14px !important;
   overflow: hidden !important;
-  padding: 0 0 24px 0 !important;
+  padding: 0 0 26px 0 !important;
   margin: 0 !important;
   display: flex !important;
   flex-direction: column !important;
@@ -1520,30 +1620,79 @@ div:has(> #section-bfb05ca6) + div > section:not(#section-3b390cd5) div[id^="row
   box-shadow: 0 10px 28px rgba(26, 24, 34, 0.06) !important;
   transition: transform 0.25s ease, border-color 0.25s ease !important;
 }
-div:has(> #section-bfb05ca6) + div > section:not(#section-3b390cd5) div[id^="row-"]:has(> div + div) > div:hover {
+#row-8266fa15 > div:hover,
+#row-a3f057c8 > div:hover,
+#row-a5f89c10 > div:hover {
   transform: translateY(-2px);
   border-color: rgba(185, 138, 66, 0.72) !important;
 }
-div:has(> #section-bfb05ca6) + div > section:not(#section-3b390cd5) div[id^="row-"]:has(> div + div) > div > div {
+
+/* Inner Systeme.io card wrappers: flatten into one full-height flex column */
+#row-8266fa15 > div > div,
+#row-a3f057c8 > div > div,
+#row-a5f89c10 > div > div,
+#row-8266fa15 div[id^="row-"],
+#row-a3f057c8 div[id^="row-"],
+#row-a5f89c10 div[id^="row-"],
+#row-8266fa15 div[id^="row-"] > div,
+#row-a3f057c8 div[id^="row-"] > div,
+#row-a5f89c10 div[id^="row-"] > div {
   display: flex !important;
   flex-direction: column !important;
   flex: 1 1 auto !important;
   height: 100% !important;
+  align-self: stretch !important;
+  width: 100% !important;
+  grid-column: auto !important;
+  grid-row: auto !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
 }
-div:has(> #section-bfb05ca6) + div > section:not(#section-3b390cd5) img {
+
+/* Card image & wrapper resets (eliminates Systeme.io 0-height padding-bottom quirk) */
+#row-8266fa15 div:has(> div > picture > img),
+#row-a3f057c8 div:has(> div > picture > img),
+#row-a5f89c10 div:has(> div > picture > img),
+#row-8266fa15 div:has(> picture > img),
+#row-a3f057c8 div:has(> picture > img),
+#row-a5f89c10 div:has(> picture > img),
+#row-8266fa15 picture,
+#row-a3f057c8 picture,
+#row-a5f89c10 picture {
+  width: 100% !important;
+  height: auto !important;
+  max-height: none !important;
+  aspect-ratio: auto !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  display: block !important;
+  align-self: stretch !important;
+}
+#row-8266fa15 img,
+#row-a3f057c8 img,
+#row-a5f89c10 img {
   width: 100% !important;
   height: auto !important;
   aspect-ratio: 16 / 10 !important;
   object-fit: cover !important;
   border-bottom: 1px solid rgba(185, 138, 66, 0.28) !important;
+  border-radius: 0 !important;
   display: block !important;
 }
-div:has(> #section-bfb05ca6) + div > section:not(#section-3b390cd5) div[id^="row-"]:has(> div + div) div[id^="text-"]:first-of-type,
-div:has(> #section-bfb05ca6) + div > section:not(#section-3b390cd5) div[id^="row-"]:has(> div + div) div[id^="headline-"] {
-  padding: 20px 24px 6px 24px !important;
+
+/* Card Titles (first text block inside each inner card row) */
+#row-8266fa15 div[id^="row-"] > div > div:has(> div[id^="text-"]):has(+ div > div[id^="text-"]),
+#row-a3f057c8 div[id^="row-"] > div > div:has(> div[id^="text-"]):has(+ div > div[id^="text-"]),
+#row-a5f89c10 div[id^="row-"] > div > div:has(> div[id^="text-"]):has(+ div > div[id^="text-"]) {
+  margin: 0 !important;
+  padding: 22px 26px 6px 26px !important;
 }
-div:has(> #section-bfb05ca6) + div > section:not(#section-3b390cd5) div[id^="row-"]:has(> div + div) div[id^="text-"]:first-of-type p,
-div:has(> #section-bfb05ca6) + div > section:not(#section-3b390cd5) div[id^="row-"]:has(> div + div) div[id^="headline-"] p {
+#row-8266fa15 div[id^="row-"] > div > div:has(> div[id^="text-"]):has(+ div > div[id^="text-"]) p,
+#row-a3f057c8 div[id^="row-"] > div > div:has(> div[id^="text-"]):has(+ div > div[id^="text-"]) p,
+#row-a5f89c10 div[id^="row-"] > div > div:has(> div[id^="text-"]):has(+ div > div[id^="text-"]) p {
   font-family: 'Cormorant Garamond', Georgia, serif !important;
   font-size: 26px !important;
   line-height: 1.18 !important;
@@ -1551,55 +1700,104 @@ div:has(> #section-bfb05ca6) + div > section:not(#section-3b390cd5) div[id^="row
   color: var(--tjq-ink) !important;
   text-align: left !important;
   margin: 0 !important;
+  padding: 0 !important;
 }
-div:has(> #section-bfb05ca6) + div > section:not(#section-3b390cd5) div[id^="row-"]:has(> div + div) div[id^="text-"]:not(:first-of-type) {
-  padding: 6px 24px 20px 24px !important;
+
+/* Card Descriptions (second text block inside each inner card row, flex-grows for equal baselines) */
+#row-8266fa15 div[id^="row-"] > div > div:has(> div[id^="text-"]) + div:has(> div[id^="text-"]),
+#row-a3f057c8 div[id^="row-"] > div > div:has(> div[id^="text-"]) + div:has(> div[id^="text-"]),
+#row-a5f89c10 div[id^="row-"] > div > div:has(> div[id^="text-"]) + div:has(> div[id^="text-"]) {
+  margin: 0 !important;
+  padding: 6px 26px 22px 26px !important;
   flex: 1 1 auto !important;
 }
-div:has(> #section-bfb05ca6) + div > section:not(#section-3b390cd5) div[id^="row-"]:has(> div + div) div[id^="text-"]:not(:first-of-type) p {
+#row-8266fa15 div[id^="row-"] > div > div:has(> div[id^="text-"]) + div:has(> div[id^="text-"]) p,
+#row-a3f057c8 div[id^="row-"] > div > div:has(> div[id^="text-"]) + div:has(> div[id^="text-"]) p,
+#row-a5f89c10 div[id^="row-"] > div > div:has(> div[id^="text-"]) + div:has(> div[id^="text-"]) p {
   font-family: 'Lora', Georgia, serif !important;
   font-size: 15.5px !important;
   line-height: 1.62 !important;
   color: #3A3342 !important;
   text-align: left !important;
   margin: 0 !important;
+  padding: 0 !important;
 }
-/* Compact, balanced pill CTA buttons on Home lead-magnet cards (never stretched full width) */
-div:has(> #section-bfb05ca6) + div > section:not(#section-3b390cd5) div:has(> [id^="button-"]) {
-  margin-top: auto !important;
-  padding: 0 24px !important;
+
+/* Compact, balanced pill CTA buttons pinned to card bottom */
+#row-8266fa15 div[id^="row-"] > div > div:has(> [id^="button-"]),
+#row-a3f057c8 div[id^="row-"] > div > div:has(> [id^="button-"]),
+#row-a5f89c10 div[id^="row-"] > div > div:has(> [id^="button-"]) {
+  margin: auto 0 0 0 !important;
+  padding: 0 26px !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: flex-start !important;
   text-align: left !important;
 }
-div:has(> #section-bfb05ca6) + div > section:not(#section-3b390cd5) [id^="button-"] {
+#row-8266fa15 [id^="button-"],
+#row-a3f057c8 [id^="button-"],
+#row-a5f89c10 [id^="button-"] {
   display: inline-flex !important;
   align-items: center !important;
   justify-content: center !important;
+  align-self: flex-start !important;
   width: auto !important;
-  min-width: 190px !important;
-  max-width: 250px !important;
-  padding: 11px 26px !important;
+  min-width: 184px !important;
+  max-width: 248px !important;
+  padding: 10px 24px !important;
   border-radius: 999px !important;
   background: linear-gradient(135deg, #ECCD8E 0%, #D8B06A 55%, #C5974E 100%) !important;
   color: #0B1530 !important;
   border: 1px solid #DFB970 !important;
   font-family: 'Lora', Georgia, serif !important;
-  font-size: 15px !important;
+  font-size: 14.5px !important;
   font-weight: 500 !important;
   line-height: 1.25 !important;
   text-decoration: none !important;
   box-shadow: 0 5px 16px rgba(133, 92, 28, 0.16) !important;
   transition: transform 0.2s ease, box-shadow 0.2s ease !important;
 }
-div:has(> #section-bfb05ca6) + div > section:not(#section-3b390cd5) [id^="button-"]:hover {
+#row-8266fa15 [id^="button-"] *,
+#row-a3f057c8 [id^="button-"] *,
+#row-a5f89c10 [id^="button-"] * {
+  color: inherit !important;
+  font-family: inherit !important;
+  font-size: inherit !important;
+}
+#row-8266fa15 [id^="button-"]:hover,
+#row-a3f057c8 [id^="button-"]:hover,
+#row-a5f89c10 [id^="button-"]:hover {
   transform: translateY(-1px);
   box-shadow: 0 8px 22px rgba(185, 138, 66, 0.34) !important;
 }
+
+/* Card 4 (The Oracle Speaks — PAID): distinct deep navy + antique gold pill CTA */
+#row-a5f89c10 > div:nth-child(2) [id^="button-"],
+#button-3de713d6 {
+  background: linear-gradient(180deg, #132245 0%, #0B1530 100%) !important;
+  color: #FAF7F0 !important;
+  border: 1px solid rgba(216, 176, 106, 0.72) !important;
+  box-shadow: 0 6px 18px rgba(11, 21, 48, 0.22) !important;
+}
+#row-a5f89c10 > div:nth-child(2) [id^="button-"]:hover,
+#button-3de713d6:hover {
+  background: linear-gradient(180deg, #1A2D59 0%, #101E42 100%) !important;
+  border-color: #E8C784 !important;
+  box-shadow: 0 8px 22px rgba(11, 21, 48, 0.32) !important;
+}
+
 @media (max-width: 767px) {
-  div:has(> #section-bfb05ca6) + div > section:not(#section-3b390cd5) {
+  #section-4052091e,
+  #section-e1aec9a9 {
     padding: 44px 0 48px 0 !important;
   }
-  div:has(> #section-bfb05ca6) + div > section:not(#section-3b390cd5) div[id^="row-"]:has(> div + div) {
+  #row-8266fa15,
+  #row-a3f057c8,
+  #row-a5f89c10 {
     grid-template-columns: 1fr !important;
-    gap: 20px !important;
+    gap: 22px !important;
+  }
+  #row-a5f89c10 {
+    margin-top: 22px !important;
   }
 }

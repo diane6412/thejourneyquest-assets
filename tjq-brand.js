@@ -74,19 +74,27 @@
       if (idx > 0 && idx < 48) {
         var prefix = txt.slice(0, idx).trim();
         if (prefix === prefix.toUpperCase()) {
-          p.innerHTML = '<span class="tjq-kicker">' + prefix + '</span>' + txt.slice(idx + sep.length).trim();
+          var cls = prefix.indexOf("PAID") === 0 ? "tjq-kicker tjq-kicker--paid" : "tjq-kicker";
+          p.innerHTML = '<span class="' + cls + '">' + prefix + '</span>' + txt.slice(idx + sep.length).trim();
         }
       }
     }
     ["text-354cf216", "text-f6d2a7e1"].forEach(function (id) {
       promoteKicker(document.getElementById(id));
     });
-    document.querySelectorAll('#row-c1ac4465 div[id^="text-"]').forEach(promoteKicker);
+    document.querySelectorAll('#row-c1ac4465 div[id^="text-"], #section-4052091e div[id^="text-"], #section-e1aec9a9 div[id^="text-"]').forEach(promoteKicker);
     var hero = document.getElementById("section-bfb05ca6");
     if (hero && hero.parentElement && hero.parentElement.nextElementSibling) {
       var nextSec = hero.parentElement.nextElementSibling.querySelector("section");
       if (nextSec && nextSec.id !== "section-3b390cd5") {
         nextSec.querySelectorAll('div[id^="text-"]').forEach(promoteKicker);
+      }
+    }
+    var learnHero = document.getElementById("section-12215af9");
+    if (learnHero && learnHero.parentElement && learnHero.parentElement.nextElementSibling) {
+      var nextLearn = learnHero.parentElement.nextElementSibling.querySelector("section");
+      if (nextLearn && nextLearn.id !== "section-2b3e5999") {
+        nextLearn.querySelectorAll('div[id^="text-"]').forEach(promoteKicker);
       }
     }
 
