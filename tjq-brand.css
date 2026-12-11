@@ -789,6 +789,7 @@ footer:has(#websitefooter-4212c176) {
   color: #3E3647 !important;
   max-width: 700px !important;
   margin-bottom: 24px !important;
+  text-align: left !important;
 }
 @media (min-width: 768px) {
   #row-c1ac4465 {
@@ -1406,4 +1407,277 @@ a.tjq-inline-link:hover {
   }
   #row-9e4a9b0d { padding: 22px 20px 6px 20px !important; }
   #row-3ea13bc8 { padding: 4px 20px 22px 20px !important; }
+}
+
+/* =========================================================================
+   v5: HOME FREE TOOLS LEAD-MAGNET STRIP (DIRECTLY UNDER HERO)
+   ========================================================================= */
+#tjq-home-free-tools {
+  background: linear-gradient(180deg, #EFE9DD 0%, #F6F1E8 100%) !important;
+  border-top: 1px solid rgba(216, 176, 106, 0.34) !important;
+  border-bottom: 1px solid rgba(185, 138, 66, 0.24) !important;
+  padding: 58px 0 64px 0 !important;
+  width: 100% !important;
+  box-sizing: border-box !important;
+}
+#tjq-home-free-tools .tjq-ft-inner {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 0 24px;
+  box-sizing: border-box;
+}
+#tjq-home-free-tools .tjq-ft-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px 28px;
+  margin-bottom: 30px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid rgba(185, 138, 66, 0.30);
+}
+#tjq-home-free-tools .tjq-ft-eyebrow {
+  display: block;
+  font-family: 'Lora', Georgia, serif;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--tjq-gold-deep);
+  margin: 0 0 8px 0;
+}
+#tjq-home-free-tools .tjq-ft-heading {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: clamp(2rem, 3.2vw, 2.6rem);
+  line-height: 1.12;
+  font-weight: 500;
+  color: var(--tjq-ink);
+  margin: 0;
+}
+#tjq-home-free-tools .tjq-ft-heading em {
+  font-style: italic;
+  font-weight: 400;
+}
+#tjq-home-free-tools .tjq-ft-sub {
+  font-family: 'Lora', Georgia, serif;
+  font-size: 15.5px;
+  line-height: 1.6;
+  color: #3E3647;
+  max-width: 440px;
+  margin: 0;
+}
+#tjq-home-free-tools .tjq-ft-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 28px;
+  align-items: stretch;
+}
+
+/* =========================================================================
+   v5: SHARED TOOL CARD DESIGN (HOME LEAD MAGNETS + LEARN 4-CARD GRID)
+   ========================================================================= */
+.tjq-tool-card {
+  background: var(--tjq-ivory) !important;
+  border: 1px solid rgba(185, 138, 66, 0.36) !important;
+  border-radius: 14px !important;
+  overflow: hidden !important;
+  display: flex !important;
+  flex-direction: column !important;
+  height: 100% !important;
+  box-sizing: border-box !important;
+  box-shadow: 0 10px 28px rgba(26, 24, 34, 0.06) !important;
+  transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease !important;
+}
+.tjq-tool-card:hover {
+  transform: translateY(-2px);
+  border-color: rgba(185, 138, 66, 0.72) !important;
+  box-shadow: 0 14px 34px rgba(26, 24, 34, 0.10) !important;
+}
+.tjq-tool-card--paid {
+  border-color: rgba(11, 21, 48, 0.28) !important;
+  background: linear-gradient(180deg, #FAF7F0 0%, #F4EFE3 100%) !important;
+}
+.tjq-tool-media {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  border-bottom: 1px solid rgba(185, 138, 66, 0.28);
+  background: var(--tjq-navy);
+  flex-shrink: 0;
+}
+.tjq-tool-media img {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+  display: block !important;
+  transition: transform 0.4s ease;
+}
+.tjq-tool-card:hover .tjq-tool-media img {
+  transform: scale(1.025);
+}
+.tjq-tool-badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 11px;
+  border-radius: 999px;
+  font-family: 'Lora', Georgia, serif;
+  font-size: 10.5px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  line-height: 1.2;
+  backdrop-filter: blur(6px);
+}
+.tjq-tool-badge--free {
+  background: rgba(250, 247, 240, 0.94);
+  color: var(--tjq-gold-deep);
+  border: 1px solid rgba(185, 138, 66, 0.45);
+}
+.tjq-tool-badge--paid {
+  background: rgba(11, 21, 48, 0.92);
+  color: var(--tjq-gold);
+  border: 1px solid rgba(216, 176, 106, 0.62);
+}
+.tjq-tool-body {
+  padding: 20px 22px 24px 22px;
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 auto;
+}
+.tjq-tool-kicker {
+  display: block;
+  font-family: 'Lora', Georgia, serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--tjq-gold-deep);
+  margin: 0 0 6px 0;
+}
+.tjq-tool-title {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 24px;
+  line-height: 1.18;
+  font-weight: 600;
+  color: var(--tjq-ink);
+  margin: 0 0 10px 0;
+  text-align: left;
+}
+.tjq-tool-desc {
+  font-family: 'Lora', Georgia, serif;
+  font-size: 15px;
+  line-height: 1.62;
+  color: #3A3342;
+  margin: 0 0 22px 0;
+  flex: 1 1 auto;
+  text-align: left;
+}
+.tjq-tool-cta-wrap {
+  margin-top: auto;
+}
+.tjq-tool-btn {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 100% !important;
+  box-sizing: border-box !important;
+  border-radius: 999px !important;
+  padding: 12px 18px !important;
+  font-family: 'Lora', Georgia, serif !important;
+  font-size: 14.5px !important;
+  font-weight: 500 !important;
+  line-height: 1.25 !important;
+  text-decoration: none !important;
+  text-align: center !important;
+  cursor: pointer !important;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease, border-color 0.2s ease !important;
+}
+.tjq-tool-btn--primary {
+  background: linear-gradient(135deg, #ECCD8E 0%, #D8B06A 55%, #C5974E 100%) !important;
+  color: #0B1530 !important;
+  border: 1px solid #DFB970 !important;
+  box-shadow: 0 5px 16px rgba(133, 92, 28, 0.16) !important;
+}
+.tjq-tool-btn--primary:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 8px 22px rgba(185, 138, 66, 0.34) !important;
+}
+.tjq-tool-btn--paid {
+  background: linear-gradient(180deg, #132245 0%, #0B1530 100%) !important;
+  color: #FAF7F0 !important;
+  border: 1px solid rgba(216, 176, 106, 0.68) !important;
+  box-shadow: 0 6px 18px rgba(11, 21, 48, 0.22) !important;
+}
+.tjq-tool-btn--paid:hover {
+  background: linear-gradient(180deg, #1A2D59 0%, #101E42 100%) !important;
+  border-color: #E8C784 !important;
+  transform: translateY(-1px);
+}
+.tjq-tool-btn--soon {
+  background: rgba(250, 247, 240, 0.9) !important;
+  color: #0B1530 !important;
+  border: 1.5px solid rgba(185, 138, 66, 0.72) !important;
+}
+.tjq-tool-btn--soon:hover {
+  background: rgba(216, 176, 106, 0.16) !important;
+  border-color: var(--tjq-gold-deep) !important;
+  transform: translateY(-1px);
+}
+.tjq-tool-note {
+  display: block;
+  margin-top: 8px;
+  font-family: 'Lora', Georgia, serif;
+  font-size: 12px;
+  font-style: italic;
+  color: var(--tjq-gold-deep);
+  text-align: center;
+}
+
+/* =========================================================================
+   v5: LEARN & EXPLORE (/learn) — 4-CARD EQUAL-HEIGHT GRID OVERRIDE
+   ========================================================================= */
+#section-a211b139 > div {
+  max-width: 1220px !important;
+}
+#row-c1ac4465.tjq-tools-grid-4 {
+  display: grid !important;
+  grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+  gap: 22px !important;
+  align-items: stretch !important;
+  padding: 0 !important;
+  margin: 0 !important;
+}
+#row-c1ac4465.tjq-tools-grid-4 > .tjq-tool-card {
+  margin: 0 !important;
+  padding: 0 !important;
+  width: 100% !important;
+  max-width: none !important;
+}
+#row-c1ac4465.tjq-tools-grid-4 .tjq-tool-title {
+  font-size: 22.5px;
+}
+#row-c1ac4465.tjq-tools-grid-4 .tjq-tool-desc {
+  font-size: 14.5px;
+  line-height: 1.6;
+}
+
+@media (max-width: 1099px) {
+  #row-c1ac4465.tjq-tools-grid-4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 24px !important;
+  }
+}
+@media (max-width: 767px) {
+  #tjq-home-free-tools {
+    padding: 44px 0 48px 0 !important;
+  }
+  #tjq-home-free-tools .tjq-ft-grid,
+  #row-c1ac4465.tjq-tools-grid-4 {
+    grid-template-columns: 1fr !important;
+    gap: 20px !important;
+  }
 }
